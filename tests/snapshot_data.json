@@ -4,7 +4,7 @@
     "name": "Креатин",
     "code": 1,
     "verdict": "работает",
-    "category": "Спорт/Когниция",
+    "category": "Спорт и производительность",
     "scienceIndex": 1265,
     "metaCount": 96,
     "citations": 119,
@@ -123,14 +123,16 @@
     ],
     "hedges_g_pmid": "41901084",
     "title": "Креатин",
-    "category_group": "sport"
+    "category_group": "sport",
+    "upper_limit_num": 5.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Омега-3",
     "name": "Омега-3",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Сердце",
+    "category": "Сердце и сосуды",
     "scienceIndex": 9791,
     "metaCount": 1008,
     "citations": 0,
@@ -251,14 +253,16 @@
     ],
     "hedges_g_pmid": "42433395",
     "title": "Омега-3",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": 5.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Витамин D",
     "name": "Витамин D",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Кости/Иммунитет",
+    "category": "Кости и суставы",
     "scienceIndex": 9002,
     "metaCount": 999,
     "citations": 212,
@@ -388,14 +392,16 @@
     ],
     "hedges_g_pmid": "42746921",
     "title": "Витамин D",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "B12",
     "name": "B12",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Нервная система/Кровь",
+    "category": "Когниция",
     "scienceIndex": 999,
     "metaCount": 97,
     "citations": 251,
@@ -543,14 +549,16 @@
     "how_to_choose": "500–1000 мкг перорально/сублингвально; при дефиците или веганам; перед приёмом — B12 + MMA + гомоцистеин.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "B12",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Магний",
     "name": "Магний",
     "code": 1,
     "verdict": "работает",
-    "category": "Минерал/Сердце",
+    "category": "Прочее",
     "scienceIndex": 928,
     "metaCount": 91,
     "citations": 590,
@@ -685,14 +693,16 @@
     ],
     "hedges_g_pmid": "42515920",
     "title": "Магний",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": 350.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Кофеин",
     "name": "Кофеин",
     "code": 1,
     "verdict": "работает",
-    "category": "Производительность",
+    "category": "Спорт и производительность",
     "scienceIndex": 4131,
     "metaCount": 388,
     "citations": 308,
@@ -821,7 +831,9 @@
     ],
     "hedges_g_pmid": "42588052",
     "title": "Кофеин",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": 200.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "L-Теанин",
@@ -945,7 +957,9 @@
     "how_to_choose": "Чистый L-теанин 100-200 мг; с кофеином 2:1 для фокуса; без «формул сна»; по необходимости.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "L-Теанин",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Бакопа",
@@ -1064,14 +1078,16 @@
     "rct": 30,
     "pubmed_term": "(Bacopa monnieri OR bacopa) AND (memory OR cognitive OR attention)",
     "title": "Бакопа",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 450.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Ежовик",
     "name": "Ежовик",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Когниция/Нервная система",
+    "category": "Когниция",
     "scienceIndex": 5,
     "metaCount": 0,
     "citations": 18,
@@ -1133,7 +1149,9 @@
     "how_to_choose": "Стандарта нет: брать съедобный гриб, а не «экстракт с нейрогенезом»; аллергикам осторожно.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Ежовик",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Гинкго",
@@ -1293,14 +1311,16 @@
     ],
     "hedges_g_pmid": "41198594",
     "title": "Гинкго",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 240.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Родиола",
     "name": "Родиола",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Усталость/Адаптоген",
+    "category": "Стресс и настроение",
     "scienceIndex": 107,
     "metaCount": 9,
     "citations": 135,
@@ -1415,14 +1435,16 @@
     "rct": 62,
     "pubmed_term": "(Rhodiola rosea) AND (fatigue OR stress OR performance OR depression)",
     "title": "Родиола",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 600.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Ашваганда",
     "name": "Ашваганда",
     "code": 1,
     "verdict": "работает",
-    "category": "Стресс/Адаптоген",
+    "category": "Стресс и настроение",
     "scienceIndex": 148,
     "metaCount": 17,
     "citations": 155,
@@ -1548,14 +1570,16 @@
     ],
     "hedges_g_pmid": "42738987",
     "title": "Ашваганда",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 1200.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Фосфатидилсерин",
     "name": "Фосфатидилсерин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Когниция/Дети",
+    "category": "Когниция",
     "scienceIndex": 131,
     "metaCount": 7,
     "citations": 14,
@@ -1648,7 +1672,9 @@
     "how_to_choose": "100-300 мг/сут PS курсами, стандартизированный состав; детям с СДВГ — только с врачом.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Фосфатидилсерин",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Alpha-GPC",
@@ -1782,14 +1808,16 @@
     "how_to_choose": "Стандарт 300-600 мг/сут курсами; при деменции — адъюнкт с врачом; здоровому «буста памяти» не ждать.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Alpha-GPC",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "CDP-холин",
     "name": "CDP-холин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Когниция/Инсульт",
+    "category": "Когниция",
     "scienceIndex": 206,
     "metaCount": 18,
     "citations": 268,
@@ -1898,14 +1926,16 @@
     "how_to_choose": "250–500 мг цитиколина курсами при когнитивных жалобах у пожилых; здоровым без диагноза — не брать.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "CDP-холин",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Гуперзин А",
     "name": "Гуперзин А",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Когниция/Деменция",
+    "category": "Когниция",
     "scienceIndex": 55,
     "metaCount": 8,
     "citations": 72,
@@ -2008,14 +2038,16 @@
     "how_to_choose": "Экстракт H. serrata 50-200 мкг циклами, не при астме/брадикардии, не с холинергическими препаратами.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Гуперзин А",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Куркумин",
     "name": "Куркумин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Воспаление/Суставы",
+    "category": "Прочее",
     "scienceIndex": 1696,
     "metaCount": 230,
     "citations": 152,
@@ -2145,14 +2177,16 @@
     ],
     "hedges_g_pmid": "42499105",
     "title": "Куркумин",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Ресвератрол",
     "name": "Ресвератрол",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 418,
     "metaCount": 57,
     "citations": 85,
@@ -2271,14 +2305,16 @@
     "how_to_choose": "Только при СД2/избыточном весе: 100–500 мг из РКИ; обычные БАД 50–100 мг смысла не имеют.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Ресвератрол",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "NAC",
     "name": "NAC",
     "code": 1,
     "verdict": "работает",
-    "category": "Психика/Депрессия",
+    "category": "Стресс и настроение",
     "scienceIndex": 2214,
     "metaCount": 251,
     "citations": 71,
@@ -2416,14 +2452,16 @@
     "how_to_choose": "Любая L-форма NAC, 600–1200 мг/сут. Дорогие «спортивные» версии не нужны — обзоры по классической форме.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "NAC",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Цинк",
     "name": "Цинк",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Иммунитет/ОРВИ",
+    "category": "Иммунитет",
     "scienceIndex": 2311,
     "metaCount": 236,
     "citations": 116,
@@ -2580,7 +2618,9 @@
     ],
     "hedges_g_pmid": "41372683",
     "title": "Цинк",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": 40.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Тирозин",
@@ -2679,14 +2719,16 @@
     "how_to_choose": "Л-тирозин 500–2000 мг однократно под стресс (соревнование, ночь без сна); не для постоянного приёма.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Тирозин",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Таурин",
     "name": "Таурин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 197,
     "metaCount": 18,
     "citations": 63,
@@ -2810,14 +2852,16 @@
     "how_to_choose": "Таурин 1.5–3 г/сут при СД2/гипертонии/стеатозе; для «энергии» или ума — не брать.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Таурин",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "CoQ10",
     "name": "CoQ10",
     "code": 1,
     "verdict": "работает",
-    "category": "Сердце",
+    "category": "Сердце и сосуды",
     "scienceIndex": 1195,
     "metaCount": 131,
     "citations": 248,
@@ -2947,14 +2991,16 @@
     "how_to_choose": "Убихинон 100–300 мг/сут; убихинол биодоступнее, но дороже; при статинах уровень падает.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "CoQ10",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Пикногенол",
     "name": "Пикногенол",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 192,
     "metaCount": 22,
     "citations": 40,
@@ -3081,7 +3127,9 @@
     "how_to_choose": "50-100 мг стандартизированного экстракта (70% процианидинов), курсом >12 недель.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Пикногенол",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Готу кола",
@@ -3185,14 +3233,16 @@
     "how_to_choose": "Экстракт со стандартизацией по тритерпенам (азиатикозид), 300-600 мг курсами; при проблемах печени не брать.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Готу кола",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Мелатонин",
     "name": "Мелатонин",
     "code": 1,
     "verdict": "работает",
-    "category": "Сон/Циркадные ритмы",
+    "category": "Сон",
     "scienceIndex": 390,
     "metaCount": 52,
     "citations": 231,
@@ -3320,14 +3370,16 @@
     ],
     "hedges_g_pmid": "42726650",
     "title": "Мелатонин",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 3.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "ГАБА",
     "name": "ГАБА",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Психика/Сон",
+    "category": "Стресс и настроение",
     "scienceIndex": 3658,
     "metaCount": 365,
     "citations": 285,
@@ -3421,14 +3473,16 @@
     "how_to_choose": "Если пробовать — 100–300 мг (дозы исследований); ожидать эффекта не стоит — карточка D.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "ГАБА",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Глицин",
     "name": "Глицин",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Нейромедиатор/Сон",
+    "category": "Когниция",
     "scienceIndex": 416,
     "metaCount": 20,
     "citations": 182,
@@ -3548,14 +3602,16 @@
     "how_to_choose": "Если пробовать — обычный глицин 3 г перед сном; эффект субъективный, ожидать науки не стоит (карточка D).",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Глицин",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Валериана",
     "name": "Валериана",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Сон/Тревожность",
+    "category": "Сон",
     "scienceIndex": 126,
     "metaCount": 12,
     "citations": 38,
@@ -3662,14 +3718,16 @@
     "how_to_choose": "300-600 мг экстракта перед сном курсом 2-4 недели; не превышать дозу, не сочетать с седативными без врача.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Валериана",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Бета-аланин",
     "name": "Бета-аланин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Спорт",
+    "category": "Спорт и производительность",
     "scienceIndex": 865,
     "metaCount": 81,
     "citations": 35,
@@ -3764,14 +3822,16 @@
     "how_to_choose": "Обычный порошок 3.2–6.4 г/сут дробно (≤1.6 г на приём — меньше покалываний); «матрицы» не нужны.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Бета-аланин",
-    "category_group": "sport"
+    "category_group": "sport",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "L-цитруллин",
     "name": "L-цитруллин",
     "code": 1,
     "verdict": "работает",
-    "category": "Спорт/Сосуды",
+    "category": "Спорт и производительность",
     "scienceIndex": 404,
     "metaCount": 26,
     "citations": 138,
@@ -3892,14 +3952,16 @@
     "how_to_choose": "Цитруллин-малат 6–8 г за 60 мин до нагрузки; биодоступнее аргинина, не метаболизируется в ЖКТ.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "L-цитруллин",
-    "category_group": "sport"
+    "category_group": "sport",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Витамин C",
     "name": "Витамин C",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Иммунитет/Антиоксидант",
+    "category": "Иммунитет",
     "scienceIndex": 1669,
     "metaCount": 159,
     "citations": 227,
@@ -4010,14 +4072,16 @@
     ],
     "hedges_g_pmid": "41158097",
     "title": "Витамин C",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": 2000.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Эхинацея",
     "name": "Эхинацея",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Иммунитет/ОРВИ",
+    "category": "Иммунитет",
     "scienceIndex": 165,
     "metaCount": 18,
     "citations": 569,
@@ -4140,14 +4204,16 @@
     ],
     "hedges_g_pmid": "40311928",
     "title": "Эхинацея",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": 900.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Бузина",
     "name": "Бузина",
     "code": 1,
     "verdict": "работает",
-    "category": "Иммунитет/ОРВИ",
+    "category": "Иммунитет",
     "scienceIndex": 42,
     "metaCount": 3,
     "citations": 211,
@@ -4237,14 +4303,16 @@
     "how_to_choose": "Стандартизированный экстракт/сироп; в первые сутки симптомов 5-7 дней; не сырые ягоды.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Бузина",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Зверобой",
     "name": "Зверобой",
     "code": 1,
     "verdict": "работает",
-    "category": "Психика/Депрессия",
+    "category": "Стресс и настроение",
     "scienceIndex": 435,
     "metaCount": 53,
     "citations": 200,
@@ -4361,14 +4429,16 @@
     "how_to_choose": "Экстракт 300 мг 3 р/д (0.3% гиперицина), курс 4-6 недель; проверить взаимодействия с лекарствами.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Зверобой",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "5-HTP",
     "name": "5-HTP",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Психика/Депрессия",
+    "category": "Стресс и настроение",
     "scienceIndex": 115,
     "metaCount": 4,
     "citations": 143,
@@ -4468,14 +4538,16 @@
     "how_to_choose": "Только с врачом; стандартизированный продукт, 100-300 мг; не с SSRI/MAOI; риск тошноты и загрязнений (EMS).",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "5-HTP",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Коллаген",
     "name": "Коллаген",
     "code": 1,
     "verdict": "работает",
-    "category": "Кожа и суставы",
+    "category": "Кости и суставы",
     "scienceIndex": 567,
     "metaCount": 28,
     "citations": 256,
@@ -4584,14 +4656,16 @@
     ],
     "hedges_g_pmid": "41574289",
     "title": "Коллаген",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": 15.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Пробиотики",
     "name": "Пробиотики",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "ЖКТ",
+    "category": "ЖКТ и пищеварение",
     "scienceIndex": 10666,
     "metaCount": 1348,
     "citations": 9,
@@ -4720,14 +4794,16 @@
     ],
     "hedges_g_pmid": "42614164",
     "title": "Пробиотики",
-    "category_group": "gut"
+    "category_group": "gut",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "B9",
     "name": "B9",
     "code": 1,
     "verdict": "работает",
-    "category": "Беременность/Кровь",
+    "category": "Женское здоровье",
     "scienceIndex": 2693,
     "metaCount": 304,
     "citations": 1012,
@@ -4839,14 +4915,16 @@
     "how_to_choose": "Обычный фолат 400–800 мкг; при MTHFR — 5-MTHF (метилфолат). В комплексах ищи именно такие дозы.",
     "upper_limit": "1000 мкг/сут (синтетическая фолиевая кислота)",
     "title": "B9",
-    "category_group": "women"
+    "category_group": "women",
+    "upper_limit_num": 1000.0,
+    "upper_limit_unit": "mcg"
   },
   {
     "id": "Железо",
     "name": "Железо",
     "code": 1,
     "verdict": "работает",
-    "category": "Кровь/Анемия",
+    "category": "Сердце и сосуды",
     "scienceIndex": 3378,
     "metaCount": 299,
     "citations": 288,
@@ -4984,14 +5062,16 @@
     "how_to_choose": "Начинать только по ферритину/ОАК. Форму не гнать: выбирайте ту, что переносится — побочки ЖКТ решают.",
     "upper_limit": "45 мг/сут",
     "title": "Железо",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": 45.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Триптофан",
     "name": "Триптофан",
     "code": 1,
     "verdict": "работает",
-    "category": "Психика/Сон",
+    "category": "Стресс и настроение",
     "scienceIndex": 145,
     "metaCount": 5,
     "citations": 158,
@@ -5094,14 +5174,16 @@
     "how_to_choose": "L-триптофан ≥1 г/сут перед сном курсом; не сочетать с SSRI/MAOI из-за серотонинового синдрома.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Триптофан",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Глюкозамин + хондроитин",
     "name": "Глюкозамин + хондроитин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Суставы/Остеоартрит",
+    "category": "Кости и суставы",
     "scienceIndex": 1168,
     "metaCount": 113,
     "citations": 338,
@@ -5223,14 +5305,16 @@
     "how_to_choose": "Хондроитин 1200 мг или глюкозамин сульфат 1500 мг (не гидрохлорид); курс 3–6 мес; нет эффекта — бросить.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Глюкозамин + хондроитин",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Витамин E",
     "name": "Витамин E",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Неврология/Метаболизм",
+    "category": "Когниция",
     "scienceIndex": 5338,
     "metaCount": 477,
     "citations": 461,
@@ -5351,14 +5435,16 @@
     "how_to_choose": "Предпочтительно из еды; в добавках не выше 400 МЕ. Форма (альфа/s-mixed) не критична — данные не различают.",
     "upper_limit": "1000 мг/сут (α-токоферол)",
     "title": "Витамин E",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 1000.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Биотин",
     "name": "Биотин",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Кожа/Волосы",
+    "category": "Красота",
     "scienceIndex": 48,
     "metaCount": 4,
     "citations": 456,
@@ -5501,14 +5587,16 @@
     "how_to_choose": "30-100 мкг/сут с едой; за 48 ч до анализов щитовидки/тропонина отменить; на волосы — только при дефиците.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Биотин",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "L-карнитин",
     "name": "L-карнитин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Неврология/Спорт",
+    "category": "Когниция",
     "scienceIndex": 1525,
     "metaCount": 153,
     "citations": 87,
@@ -5632,14 +5720,16 @@
     "how_to_choose": "Обычный L-карнитин для метаболизма — 1–2 г/сут; при нейропатии — ацетил-L-карнитин, дозы под врача.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "L-карнитин",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "BCAA",
     "name": "BCAA",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Печень/Спорт",
+    "category": "ЖКТ и пищеварение",
     "scienceIndex": 4011,
     "metaCount": 338,
     "citations": 289,
@@ -5738,14 +5828,16 @@
     "how_to_choose": "Брать добавку только под цирроз с энцефалопатией; для спорта бессмысленно — белок/протеин эффективнее.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "BCAA",
-    "category_group": "liver"
+    "category_group": "liver",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Аргинин",
     "name": "Аргинин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Сосуды/Беременность",
+    "category": "Сердце и сосуды",
     "scienceIndex": 4412,
     "metaCount": 371,
     "citations": 119,
@@ -5848,14 +5940,16 @@
     "how_to_choose": "Если аргинин: L-форма, без «технологий». Доза — по цели приёма (преэклампсия / НЭК — по назначению врача).",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Аргинин",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Кальций",
     "name": "Кальций",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Кости/Беременность",
+    "category": "Кости и суставы",
     "scienceIndex": 3714,
     "metaCount": 348,
     "citations": 37,
@@ -5988,14 +6082,16 @@
     "how_to_choose": "Сначала еда (молоко/кунжут); добавка 500–600 мг + витамин D. Карбонат или цитрат — по переносимости.",
     "upper_limit": "2500 мг/сут",
     "title": "Кальций",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": 2500.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Гиалуроновая кислота",
     "name": "Гиалуроновая кислота",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Кожа и суставы",
+    "category": "Кости и суставы",
     "scienceIndex": 4100,
     "metaCount": 449,
     "citations": 99,
@@ -6108,14 +6204,16 @@
     "how_to_choose": "Пероральная форма смысла не имеет (данных нет); инъекции — обсуждать с врачом, PRP эффективнее по WOMAC.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Гиалуроновая кислота",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Псиллиум",
     "name": "Псиллиум",
     "code": 1,
     "verdict": "работает",
-    "category": "ЖКТ/Метаболизм",
+    "category": "ЖКТ и пищеварение",
     "scienceIndex": 405,
     "metaCount": 37,
     "citations": 103,
@@ -6231,14 +6329,16 @@
     ],
     "hedges_g_pmid": "42687548",
     "title": "Псиллиум",
-    "category_group": "gut"
+    "category_group": "gut",
+    "upper_limit_num": 30.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Имбирь",
     "name": "Имбирь",
     "code": 1,
     "verdict": "работает",
-    "category": "ЖКТ/Метаболизм",
+    "category": "ЖКТ и пищеварение",
     "scienceIndex": 537,
     "metaCount": 61,
     "citations": 53,
@@ -6358,14 +6458,16 @@
     ],
     "hedges_g_pmid": "38770631",
     "title": "Имбирь",
-    "category_group": "gut"
+    "category_group": "gut",
+    "upper_limit_num": 4.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Чеснок",
     "name": "Чеснок",
     "code": 1,
     "verdict": "работает",
-    "category": "Сосуды/Метаболизм",
+    "category": "Сердце и сосуды",
     "scienceIndex": 639,
     "metaCount": 82,
     "citations": 11,
@@ -6486,14 +6588,16 @@
     ],
     "hedges_g_pmid": "36640154",
     "title": "Чеснок",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": 1200.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Клюква",
     "name": "Клюква",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Мочеполовая система",
+    "category": "ЖКТ и пищеварение",
     "scienceIndex": 136,
     "metaCount": 13,
     "citations": 201,
@@ -6603,14 +6707,16 @@
     "how_to_choose": "Концентрат с PAC ~36 мг/сут (сок без сахара); курсом при рецидивах; при симптомах — к врачу.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Клюква",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Пустырник",
     "name": "Пустырник",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Сердце",
+    "category": "Сердце и сосуды",
     "scienceIndex": 25,
     "metaCount": 4,
     "citations": 287,
@@ -6745,14 +6851,16 @@
     "how_to_choose": "Экстракт/настойка по фармакопее (флавоноиды ≥0.2%); при гипертензии — контроль АД с врачом.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Пустырник",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Боярышник",
     "name": "Боярышник",
     "code": 1,
     "verdict": "работает",
-    "category": "Сердце",
+    "category": "Сердце и сосуды",
     "scienceIndex": 589,
     "metaCount": 73,
     "citations": 336,
@@ -6859,14 +6967,16 @@
     "how_to_choose": "Стандартизованный экстракт 600–1200 мг/сут; только при СН по назначению врача и с проверкой взаимодействий.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Боярышник",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Бета-глюканы овса",
     "name": "Бета-глюканы овса",
     "code": 1,
     "verdict": "работает",
-    "category": "Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 171,
     "metaCount": 11,
     "citations": 54,
@@ -6950,14 +7060,16 @@
     "how_to_choose": "Овсяный бета-глюкан 3 г/сут — из овсянки/отрубей или добавки; без заявлений про «детокс».",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Бета-глюканы овса",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Рибофлавин",
     "name": "Рибофлавин",
     "code": 1,
     "verdict": "работает",
-    "category": "Неврология/Метаболизм",
+    "category": "Когниция",
     "scienceIndex": 818,
     "metaCount": 65,
     "citations": 138,
@@ -7053,14 +7165,16 @@
     "how_to_choose": "Обычный рибофлавин 400 мг/сут (не «активные формы»), курс от 3 месяцев; дешёвый и безопасный.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Рибофлавин",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Лютеин + зеаксантин",
     "name": "Лютеин + зеаксантин",
     "code": 1,
     "verdict": "работает",
-    "category": "Глаза/Зрение",
+    "category": "Красота",
     "scienceIndex": 678,
     "metaCount": 62,
     "citations": 152,
@@ -7173,14 +7287,16 @@
     "how_to_choose": "Дозировка AREDS2 — 10 мг лютеина + 2 мг зеаксантина с жирной едой; покупать не «формулы», а состав.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Лютеин + зеаксантин",
-    "category_group": "vision"
+    "category_group": "vision",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Инозитол",
     "name": "Инозитол",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Женское здоровье/СПКЯ",
+    "category": "Женское здоровье",
     "scienceIndex": 1230,
     "metaCount": 150,
     "citations": 109,
@@ -7296,14 +7412,16 @@
     "how_to_choose": "Мио-инозитол 2–4 г/сут — дозы исследований; при СПКЯ и ГДМ только с врачом, осторожно с литием.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Инозитол",
-    "category_group": "women"
+    "category_group": "women",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Альфа-липоевая кислота",
     "name": "Альфа-липоевая кислота",
     "code": 1,
     "verdict": "работает",
-    "category": "Неврология/Метаболизм",
+    "category": "Когниция",
     "scienceIndex": 590,
     "metaCount": 58,
     "citations": 84,
@@ -7421,14 +7539,16 @@
     "how_to_choose": "600 мг/сут — доза исследований; выше только с врачом; при диабете корректировать сахароснижающие.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Альфа-липоевая кислота",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "D-манноза",
     "name": "D-манноза",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Мочеполовая система",
+    "category": "ЖКТ и пищеварение",
     "scienceIndex": 15,
     "metaCount": 0,
     "citations": 284,
@@ -7559,14 +7679,16 @@
     "how_to_choose": "1-2 г/сут курсом; только адъювант/профилактика, не лечение ИМП; при симптомах — врач.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "D-манноза",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Мака",
     "name": "Мака",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Сексуальное здоровье",
+    "category": "Женское здоровье",
     "scienceIndex": 75,
     "metaCount": 8,
     "citations": 22,
@@ -7657,14 +7779,16 @@
     "how_to_choose": "1.5-3 г/сут порошка стандартизированного корня; безопасность длительного приёма не доказана.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Мака",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Хром",
     "name": "Хром",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Метаболизм/Диабет",
+    "category": "Прочее",
     "scienceIndex": 348,
     "metaCount": 39,
     "citations": 84,
@@ -7776,14 +7900,16 @@
     "how_to_choose": "Пиколинат 200–400 мкг/сут под контролем глюкозы при СД2/СПКЯ; для похудения здоровым — не брать.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Хром",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Астаксантин",
     "name": "Астаксантин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Кожа и суставы",
+    "category": "Кости и суставы",
     "scienceIndex": 140,
     "metaCount": 17,
     "citations": 68,
@@ -7901,14 +8027,16 @@
     "how_to_choose": "3-6 мг/сут для кожи, 4-12 мг/сут с жирами для восстановления; стандартизация по Haematococcus pluvialis.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Астаксантин",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Расторопша",
     "name": "Расторопша",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Печень",
+    "category": "ЖКТ и пищеварение",
     "scienceIndex": 414,
     "metaCount": 49,
     "citations": 99,
@@ -8021,14 +8149,16 @@
     "how_to_choose": "Силимарин 420 мг/сут (не порошок), курсы месяцами; при жалобах — сначала диагностика печени.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Расторопша",
-    "category_group": "liver"
+    "category_group": "liver",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Лактоферрин",
     "name": "Лактоферрин",
     "code": 1,
     "verdict": "работает",
-    "category": "Иммунитет/Дети",
+    "category": "Иммунитет",
     "scienceIndex": 140,
     "metaCount": 14,
     "citations": 227,
@@ -8148,14 +8278,16 @@
     "how_to_choose": "100-200 мг/сут лактоферрина; для недоношенных — только по назначению; осторожно при аллергии на молоко.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Лактоферрин",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "SAMe",
     "name": "SAMe",
     "code": 1,
     "verdict": "работает",
-    "category": "Психика/Суставы",
+    "category": "Стресс и настроение",
     "scienceIndex": 2504,
     "metaCount": 161,
     "citations": 165,
@@ -8269,14 +8401,16 @@
     "how_to_choose": "Кишечнорастворимые формы, 400–800 мг/д натощак; при депрессии/биполярке — только с врачом. Дорого.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "SAMe",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Йохимбин",
     "name": "Йохимбин",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Сексуальное здоровье",
+    "category": "Женское здоровье",
     "scienceIndex": 6,
     "metaCount": 0,
     "citations": 460,
@@ -8417,14 +8551,16 @@
     "how_to_choose": "Старт 2.5 мг, максимум 10 мг, с врачом и контролем АД/пульса; не с антидепрессантами; в ЕС/Канаде запрещён.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Йохимбин",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Пажитник",
     "name": "Пажитник",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Сексуальное здоровье",
+    "category": "Женское здоровье",
     "scienceIndex": 151,
     "metaCount": 21,
     "citations": 79,
@@ -8527,14 +8663,16 @@
     "how_to_choose": "Стандартизированный по сапонинам экстракт, 500 мг - несколько г/сут; при СД2 — контроль гликемии с врачом.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Пажитник",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Чёрный тмин",
     "name": "Чёрный тмин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Воспаление/Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 324,
     "metaCount": 37,
     "citations": 54,
@@ -8656,14 +8794,16 @@
     "how_to_choose": "Порошок семян 1–2 г/сут или масло; стандартизация по тимохинону желательна — эффект дозозависим.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Чёрный тмин",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Трибулус",
     "name": "Трибулус",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Сексуальное здоровье/Спорт",
+    "category": "Женское здоровье",
     "scienceIndex": 14,
     "metaCount": 1,
     "citations": 137,
@@ -8796,14 +8936,16 @@
     "how_to_choose": "Экстракт сапонинов 750-1500 мг/сут; при ЭД — к врачу; за «тестостероновыми бустерами» платить не стоит.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Трибулус",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "NMN",
     "name": "NMN",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Старение/Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 7141,
     "metaCount": 689,
     "citations": 21,
@@ -8900,14 +9042,16 @@
     "how_to_choose": "Если пробовать: 250–1000 мг/д (дозы РКИ) короткими курсами; метаболического эффекта ожидать не стоит.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "NMN",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Кордицепс",
     "name": "Кордицепс",
     "code": 1,
     "verdict": "работает",
-    "category": "Почки/Выносливость",
+    "category": "ЖКТ и пищеварение",
     "scienceIndex": 94,
     "metaCount": 12,
     "citations": 19,
@@ -9004,14 +9148,16 @@
     "how_to_choose": "1-3 г/сут стандартизированного гриба, с проверкой качества; при ХБП/трансплантации — только с врачом.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Кордицепс",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Рейши",
     "name": "Рейши",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Иммунитет/Грибы",
+    "category": "Иммунитет",
     "scienceIndex": 49,
     "metaCount": 4,
     "citations": 44,
@@ -9107,14 +9253,16 @@
     "how_to_choose": "1-2 г экстракта/сут, стандартизация по полисахаридам и тритерпенам; при онкологии — только с врачом.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Рейши",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Хлорофилл",
     "name": "Хлорофилл",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 7,
     "metaCount": 0,
     "citations": 493,
@@ -9254,14 +9402,16 @@
     "how_to_choose": "Хлорофиллин 100 мг/сут — только при известной афлатоксиновой нагрузке; на кожу — гель с Cu-хлорофиллином.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Хлорофилл",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Сывороточный протеин",
     "name": "Сывороточный протеин",
     "code": 1,
     "verdict": "работает",
-    "category": "Спорт/Мышцы",
+    "category": "Спорт и производительность",
     "scienceIndex": 792,
     "metaCount": 65,
     "citations": 135,
@@ -9383,14 +9533,16 @@
     "how_to_choose": "Изолят при лактозной непереносимости; 20–40 г после тренировки; ориентир — лейцин ≥2.5 г на порцию.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Сывороточный протеин",
-    "category_group": "sport"
+    "category_group": "sport",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Глутамин",
     "name": "Глутамин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Критические состояния/Спорт",
+    "category": "Прочее",
     "scienceIndex": 2063,
     "metaCount": 226,
     "citations": 79,
@@ -9494,14 +9646,16 @@
     "how_to_choose": "Не нужна здоровым людям при полноценном питании; в клинике используйте препараты по назначению врача, не БАД.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Глутамин",
-    "category_group": "critical"
+    "category_group": "critical",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Босвеллия",
     "name": "Босвеллия",
     "code": 1,
     "verdict": "работает",
-    "category": "Воспаление/Суставы",
+    "category": "Прочее",
     "scienceIndex": 168,
     "metaCount": 17,
     "citations": 12,
@@ -9609,14 +9763,16 @@
     "how_to_choose": "Экстракт с AKBA ≥30%, лучше стандартизированные формы; 300-500 мг 2-3 р/день курсом.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Босвеллия",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Витамин K2",
     "name": "Витамин K2",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Кости/Сосуды",
+    "category": "Кости и суставы",
     "scienceIndex": 211,
     "metaCount": 18,
     "citations": 196,
@@ -9737,14 +9893,16 @@
     "how_to_choose": "Менахинон MK-7 45–180 мкг/сут с жирами; не начинать на варфарине; приоритет — остеопороз.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Витамин K2",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Берберин",
     "name": "Берберин",
     "code": 1,
     "verdict": "работает",
-    "category": "Метаболизм/Диабет",
+    "category": "Прочее",
     "scienceIndex": 57,
     "metaCount": 9,
     "citations": 103,
@@ -9863,14 +10021,16 @@
     "rct": 12,
     "pubmed_term": "(berberine supplementation) AND (diabetes OR metabolic OR cholesterol OR weight)",
     "title": "Берберин",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": 1500.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Кверцетин",
     "name": "Кверцетин",
     "code": 1,
     "verdict": "работает",
-    "category": "Воспаление/Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 194,
     "metaCount": 19,
     "citations": 113,
@@ -9989,14 +10149,16 @@
     "how_to_choose": "500–1000 мг/сут с пиперином (биодоступность); при давлении — не вместо, а вместе с лечением.",
     "upper_limit": "Формального UL не установлен — данных о токсичности нет.",
     "title": "Кверцетин",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Шатавари",
     "name": "Шатавари",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 8,
     "metaCount": 0,
     "citations": 24,
@@ -10110,7 +10272,9 @@
     "pubmed_term": "(Asparagus racemosus) AND (hormone OR menopause OR lactation)",
     "ma_top3": [],
     "title": "Шатавари",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": 1.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Астрагал",
@@ -10266,14 +10430,16 @@
       }
     ],
     "title": "Астрагал",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": 3.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Шлемник",
     "name": "Шлемник",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Настроение",
+    "category": "Стресс и настроение",
     "scienceIndex": 43,
     "metaCount": 5,
     "citations": 179,
@@ -10412,7 +10578,9 @@
       }
     ],
     "title": "Шлемник",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 9.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Пассифлора",
@@ -10560,7 +10728,9 @@
       }
     ],
     "title": "Пассифлора",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 4.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Мелисса",
@@ -10701,14 +10871,16 @@
       }
     ],
     "title": "Мелисса",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 3.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Лаванда",
     "name": "Лаванда",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Настроение",
+    "category": "Стресс и настроение",
     "scienceIndex": 371,
     "metaCount": 25,
     "citations": 93,
@@ -10855,7 +11027,9 @@
       }
     ],
     "title": "Лаванда",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 160.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Чага",
@@ -10990,7 +11164,9 @@
     "hedges_g_pmid": "41632265",
     "ma_top3": [],
     "title": "Чага",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Шиитаке",
@@ -11121,14 +11297,16 @@
       }
     ],
     "title": "Шиитаке",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": 3.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Глутатион",
     "name": "Глутатион",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 1214,
     "metaCount": 97,
     "citations": 197,
@@ -11263,7 +11441,9 @@
       }
     ],
     "title": "Глутатион",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": 2.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "PQQ",
@@ -11385,14 +11565,16 @@
     "pubmed_term": "(pyrroloquinoline quinone OR PQQ) AND (cognition OR mitochondria)",
     "ma_top3": [],
     "title": "PQQ",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 40.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Сульфорафан",
     "name": "Сульфорафан",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 127,
     "metaCount": 10,
     "citations": 43,
@@ -11535,14 +11717,16 @@
       }
     ],
     "title": "Сульфорафан",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "MSM",
     "name": "MSM",
     "code": 1,
     "verdict": "работает",
-    "category": "Кожа и суставы",
+    "category": "Кости и суставы",
     "scienceIndex": 1939,
     "metaCount": 279,
     "citations": 63,
@@ -11676,14 +11860,16 @@
       }
     ],
     "title": "MSM",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": 6.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "Гимнема",
     "name": "Гимнема",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 24,
     "metaCount": 2,
     "citations": 1127,
@@ -11819,14 +12005,16 @@
       }
     ],
     "title": "Гимнема",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": 1.0,
+    "upper_limit_unit": "g"
   },
   {
     "id": "B1",
     "name": "B1",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Неврология/Метаболизм",
+    "category": "Когниция",
     "scienceIndex": 710,
     "metaCount": 64,
     "citations": 871,
@@ -11920,7 +12108,9 @@
       }
     ],
     "title": "B1",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Холин",
@@ -12008,14 +12198,16 @@
       }
     ],
     "title": "Холин",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "EPA",
     "name": "EPA",
     "code": 1,
     "verdict": "работает",
-    "category": "Сердце",
+    "category": "Сердце и сосуды",
     "scienceIndex": 4196,
     "metaCount": 414,
     "citations": 494,
@@ -12102,14 +12294,16 @@
       }
     ],
     "title": "EPA",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Витамин A",
     "name": "Витамин A",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 4164,
     "metaCount": 371,
     "citations": 701,
@@ -12203,14 +12397,16 @@
       }
     ],
     "title": "Витамин A",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "B2",
     "name": "B2",
     "code": 1,
     "verdict": "работает",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 917,
     "metaCount": 76,
     "citations": 1111,
@@ -12292,14 +12488,16 @@
       }
     ],
     "title": "B2",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "B3",
     "name": "B3",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 3220,
     "metaCount": 354,
     "citations": 51,
@@ -12381,14 +12579,16 @@
       }
     ],
     "title": "B3",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "B5",
     "name": "B5",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 130,
     "metaCount": 6,
     "citations": 828,
@@ -12476,14 +12676,16 @@
       }
     ],
     "title": "B5",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "B6",
     "name": "B6",
     "code": 1,
     "verdict": "работает",
-    "category": "Неврология/Метаболизм",
+    "category": "Когниция",
     "scienceIndex": 1612,
     "metaCount": 166,
     "citations": 174,
@@ -12570,7 +12772,9 @@
       }
     ],
     "title": "B6",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Лизин",
@@ -12648,14 +12852,16 @@
       }
     ],
     "title": "Лизин",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Кремний",
     "name": "Кремний",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Кости/Иммунитет",
+    "category": "Кости и суставы",
     "scienceIndex": 25,
     "metaCount": 2,
     "citations": 17,
@@ -12716,14 +12922,16 @@
       }
     ],
     "title": "Кремний",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": 25.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "HMB",
     "name": "HMB",
     "code": 1,
     "verdict": "работает",
-    "category": "Спорт",
+    "category": "Спорт и производительность",
     "scienceIndex": 500,
     "metaCount": 54,
     "citations": 368,
@@ -12816,7 +13024,9 @@
       }
     ],
     "title": "HMB",
-    "category_group": "sport"
+    "category_group": "sport",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Карнозин",
@@ -12913,7 +13123,9 @@
       }
     ],
     "title": "Карнозин",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Женьшень",
@@ -13029,14 +13241,16 @@
       }
     ],
     "title": "Женьшень",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Селен",
     "name": "Селен",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 2633,
     "metaCount": 328,
     "citations": 162,
@@ -13136,7 +13350,9 @@
       }
     ],
     "title": "Селен",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Йод",
@@ -13233,14 +13449,16 @@
       }
     ],
     "title": "Йод",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Молибден",
     "name": "Молибден",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 115,
     "metaCount": 12,
     "citations": 896,
@@ -13313,14 +13531,16 @@
       }
     ],
     "title": "Молибден",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Витамин K1",
     "name": "Витамин K1",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Кости/Иммунитет",
+    "category": "Кости и суставы",
     "scienceIndex": 231,
     "metaCount": 17,
     "citations": 23,
@@ -13412,14 +13632,16 @@
       }
     ],
     "title": "Витамин K1",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Ниацинамид",
     "name": "Ниацинамид",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Кожа и суставы",
+    "category": "Кости и суставы",
     "scienceIndex": 1931,
     "metaCount": 220,
     "citations": 51,
@@ -13496,14 +13718,16 @@
       }
     ],
     "title": "Ниацинамид",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Цистеин",
     "name": "Цистеин",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 2783,
     "metaCount": 284,
     "citations": 63,
@@ -13594,14 +13818,16 @@
       }
     ],
     "title": "Цистеин",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "S. boulardii",
     "name": "S. boulardii",
     "code": 1,
     "verdict": "работает",
-    "category": "Кишечник",
+    "category": "ЖКТ и пищеварение",
     "scienceIndex": 368,
     "metaCount": 48,
     "citations": 631,
@@ -13693,14 +13919,16 @@
       -1.18
     ],
     "hedges_g_pmid": "40535538",
-    "category_group": "gut"
+    "category_group": "gut",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "LGG",
     "name": "LGG",
     "code": 1,
     "verdict": "работает",
-    "category": "Кишечник",
+    "category": "ЖКТ и пищеварение",
     "scienceIndex": 297,
     "metaCount": 25,
     "citations": 386,
@@ -13784,14 +14012,16 @@
       0.45
     ],
     "hedges_g_pmid": "39060543",
-    "category_group": "gut"
+    "category_group": "gut",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "B. lactis",
     "name": "B. lactis",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Кишечник",
+    "category": "ЖКТ и пищеварение",
     "scienceIndex": 588,
     "metaCount": 25,
     "citations": 230,
@@ -13877,7 +14107,9 @@
       }
     ],
     "title": "B. lactis",
-    "category_group": "gut"
+    "category_group": "gut",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "DHA",
@@ -13970,14 +14202,16 @@
       }
     ],
     "title": "DHA",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "GLA",
     "name": "GLA",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Кожа и суставы",
+    "category": "Кости и суставы",
     "scienceIndex": 469,
     "metaCount": 41,
     "citations": 73,
@@ -14065,14 +14299,16 @@
       }
     ],
     "title": "GLA",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Медь",
     "name": "Медь",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 2670,
     "metaCount": 309,
     "citations": 1078,
@@ -14150,14 +14386,16 @@
       }
     ],
     "title": "Медь",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Марганец",
     "name": "Марганец",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 541,
     "metaCount": 76,
     "citations": 743,
@@ -14228,14 +14466,16 @@
       }
     ],
     "title": "Марганец",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Калий",
     "name": "Калий",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Сердце",
+    "category": "Сердце и сосуды",
     "scienceIndex": 9614,
     "metaCount": 745,
     "citations": 579,
@@ -14327,14 +14567,16 @@
       }
     ],
     "title": "Калий",
-    "category_group": "cardio"
+    "category_group": "cardio",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Бор",
     "name": "Бор",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Кости/Иммунитет",
+    "category": "Кости и суставы",
     "scienceIndex": 18,
     "metaCount": 1,
     "citations": 128,
@@ -14402,14 +14644,16 @@
       }
     ],
     "title": "Бор",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Бетаин",
     "name": "Бетаин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 142,
     "metaCount": 10,
     "citations": 47,
@@ -14506,14 +14750,16 @@
       0.98
     ],
     "hedges_g_pmid": "39514262",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Метионин",
     "name": "Метионин",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Метаболизм",
+    "category": "Прочее",
     "scienceIndex": 43,
     "metaCount": 5,
     "citations": 216,
@@ -14598,14 +14844,16 @@
       }
     ],
     "title": "Метионин",
-    "category_group": "metab"
+    "category_group": "metab",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Орнитин",
     "name": "Орнитин",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Спорт",
+    "category": "Спорт и производительность",
     "scienceIndex": 52,
     "metaCount": 3,
     "citations": 4,
@@ -14678,7 +14926,9 @@
       }
     ],
     "title": "Орнитин",
-    "category_group": "sport"
+    "category_group": "sport",
+    "upper_limit_num": 0.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Майтаке",
@@ -14758,14 +15008,16 @@
       }
     ],
     "title": "Майтаке",
-    "category_group": "immune"
+    "category_group": "immune",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "PABA",
     "name": "PABA",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Общее",
+    "category": "Прочее",
     "scienceIndex": 63,
     "metaCount": 5,
     "citations": 53,
@@ -14842,14 +15094,16 @@
       }
     ],
     "title": "PABA",
-    "category_group": "general"
+    "category_group": "general",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Пролин",
     "name": "Пролин",
     "code": -1,
     "verdict": "не подтверждено",
-    "category": "Кожа и суставы",
+    "category": "Кости и суставы",
     "scienceIndex": 71,
     "metaCount": 3,
     "citations": 12,
@@ -14929,14 +15183,16 @@
       }
     ],
     "title": "Пролин",
-    "category_group": "bone"
+    "category_group": "bone",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   },
   {
     "id": "Серин",
     "name": "Серин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Неврология/Метаболизм",
+    "category": "Когниция",
     "scienceIndex": 2,
     "metaCount": 0,
     "citations": 113,
@@ -15016,14 +15272,16 @@
       }
     ],
     "title": "Серин",
-    "category_group": "brain"
+    "category_group": "brain",
+    "upper_limit_num": 400.0,
+    "upper_limit_unit": "mg"
   },
   {
     "id": "Аланин",
     "name": "Аланин",
     "code": 0,
     "verdict": "зависит от контекста",
-    "category": "Спорт",
+    "category": "Спорт и производительность",
     "scienceIndex": 5,
     "metaCount": 1,
     "citations": 301,
@@ -15101,6 +15359,8 @@
       }
     ],
     "title": "Аланин",
-    "category_group": "sport"
+    "category_group": "sport",
+    "upper_limit_num": null,
+    "upper_limit_unit": null
   }
 ]
