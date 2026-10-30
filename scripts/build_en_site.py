@@ -315,6 +315,21 @@ def translate_attr_value(html, attr, en_dict):
     return pattern.sub(repl, html)
 
 
+def apply_vars(text, vars_json):
+    """Подставить {g} и подобные метки из data-i18n-vars='{"g": "C"}'."""
+    if not text or not vars_json:
+        return text
+    try:
+        data = json.loads(vars_json)
+    except (ValueError, TypeError):
+        return text
+    if not isinstance(data, dict):
+        return text
+    for key, value in data.items():
+        text = text.replace("{" + str(key) + "}", str(value))
+    return text
+
+
 def translate_text_content(html, en_dict):
     """Заменить текст внутри элементов с data-i18n-text="key"."""
     pattern = re.compile(
@@ -329,10 +344,186 @@ def translate_text_content(html, en_dict):
         tag_close = m.group(4)
         val = en_dict.get(key)
         if val is not None and inner.strip():
+            vm = re.search(r"data-i18n-vars='([^']*)'", tag_open)
+            val = apply_vars(val, vm.group(1) if vm else None)
             return f'{tag_open}{val}{tag_close}'
         return m.group(0)
 
     return pattern.sub(repl, html)
+
+
+# Маркер data-i18n-* -> настоящий атрибут, в котором лежит текст.
+# На RU-странице текст продублирован в атрибуте (aria-label="..."),
+# а маркер только ссылается на ключ. На EN-странице маркер снимается,
+# поэтому значение атрибута надо подставить заранее (PROD-03).
+MARKER_TO_ATTR = {
+    "data-i18n-title": "title",
+    "data-i18n-aria-label": "aria-label",
+    "data-i18n-placeholder": "placeholder",
+    "data-i18n-alt": "alt",
+    "data-i18n-tooltip": "data-tooltip",
+}
+
+
+def _escape_attr(value):
+    return value.replace("&", "&amp;").replace('"', "&quot;")
+
+
+def translate_marker_attrs(html, en_dict):
+    """Подставить перевод в title / aria-label / placeholder / alt / data-tooltip.
+
+    Без этого на EN-странице маркер удаляется, а русский атрибут остаётся.
+    """
+    pattern = re.compile(
+        r'<[^>]*\bdata-i18n-(?:title|aria-label|placeholder|alt|tooltip)='
+        r'"[^"]*"[^>]*>'
+    )
+
+    def fix_tag(m):
+        tag = m.group(0)
+        vm = re.search(r"data-i18n-vars='([^']*)'", tag)
+        vars_json = vm.group(1) if vm else None
+        for marker, attr in MARKER_TO_ATTR.items():
+            km = re.search(re.escape(marker) + r'="([^"]*)"', tag)
+            if not km:
+                continue
+            val = en_dict.get(km.group(1))
+            if val is None:
+                continue
+            val = _escape_attr(apply_vars(val, vars_json))
+            attr_re = r'(?<![\w-])' + re.escape(attr) + r'="[^"]*"'
+            if re.search(attr_re, tag):
+                tag = re.sub(attr_re, lambda _m, a=attr, v=val: f'{a}="{v}"',
+                             tag, count=1)
+            else:
+                tag = re.sub(r'(\s*/?>)$',
+                             lambda _m, a=attr, v=val: f' {a}="{v}"' + _m.group(1),
+                             tag)
+        return tag
+
+    return pattern.sub(fix_tag, html)
+
+
+def translate_content_values(html, ru_to_en):
+    """Перевести content="..." у meta, если значение есть в словаре.
+
+    Нужно для тегов, которые не покрыты translate_head_tags:
+    apple-mobile-web-app-title, twitter:title, twitter:description.
+    """
+    def repl(m):
+        prefix, quote, value = m.group(1), m.group(2), m.group(3)
+        en = ru_to_en.get(value)
+        if en is None:
+            return m.group(0)
+        return f'{prefix}={quote}{en}{quote}'
+
+    return re.sub(r'\b(content)=(["\'])([^"\']*)\2', repl, html)
+
+
+def translate_jsonld(html, ru_to_en):
+    """Перевести строковые значения внутри JSON-LD.
+
+    Значение заменяется только при точном совпадении со значением из
+    словаря i18n.js, поэтому структура JSON остаётся валидной.
+    """
+    def fix_block(m):
+        block = m.group(0)
+
+        def rep(mm):
+            value = mm.group(1)
+            en = ru_to_en.get(value)
+            if en is None or '"' in en:
+                return mm.group(0)
+            return '"' + en + '"'
+
+        block = re.sub(r'"([^"]*)"', rep, block)
+        block = block.replace('"inLanguage": "ru"', '"inLanguage": "en"')
+        return block
+
+    return re.sub(r'<script type="application/ld\+json">.*?</script>',
+                  fix_block, html, flags=re.DOTALL)
+
+
+CYRILLIC = re.compile(r"[А-Яа-яЁё]")
+
+
+def _drop_block_comments(text):
+    """Удалить CSS/JS-комментарии /* ... */, если внутри кириллица."""
+    return re.sub(
+        r"/\*.*?\*/",
+        lambda m: "" if CYRILLIC.search(m.group(0)) else m.group(0),
+        text,
+        flags=re.DOTALL,
+    )
+
+
+def strip_russian_comments(html):
+    """Удалить комментарии с кириллицей на EN-странице (PROD-03).
+
+    EN-копия не должна содержать русского текста вообще, включая
+    комментарии: их читают в исходнике страницы, и они выдают машинный
+    перевод. Код при этом не меняется — удаляются только комментарии.
+    """
+    html = re.sub(
+        r"<!--.*?-->",
+        lambda m: "" if CYRILLIC.search(m.group(0)) else m.group(0),
+        html,
+        flags=re.DOTALL,
+    )
+    html = re.sub(r"<style[^>]*>.*?</style>", lambda m: _drop_block_comments(m.group(0)),
+                  html, flags=re.DOTALL)
+    html = re.sub(r"<script[^>]*>.*?</script>", lambda m: _drop_block_comments(m.group(0)),
+                  html, flags=re.DOTALL)
+
+    out = []
+    for line in html.split("\n"):
+        stripped = line.lstrip()
+        if stripped.startswith("//") and CYRILLIC.search(line):
+            continue
+        idx = line.rfind("//")
+        if idx > 0 and line[idx - 1] != ":" and CYRILLIC.search(line[idx:]):
+            head = line[:idx]
+            if not CYRILLIC.search(head):
+                line = head.rstrip()
+        out.append(line)
+    return "\n".join(out)
+
+
+def build_en_data_index():
+    """Собрать docs/en/data_index_en.json — data_index.json с EN-полями.
+
+    trends.html строит графики и инсайты из data_index.json, где названия
+    добавок и категории записаны по-русски. Английские значения берём из
+    overlay docs/data_en.json (поле name / category / verdict / effects).
+    """
+    with open(os.path.join(DOCS, "data_index.json"), "r", encoding="utf-8") as f:
+        index = json.load(f)
+    with open(os.path.join(DOCS, "data_en.json"), "r", encoding="utf-8") as f:
+        overlay = json.load(f).get("supplements", {})
+
+    translated = 0
+    for card in index.get("supplements", []):
+        ov = overlay.get(card.get("id"), {})
+        for field in ("name", "category", "verdict", "effects", "upper_limit"):
+            if ov.get(field):
+                card[field] = ov[field]
+                translated += 1
+        ru_ints = card.get("interactions") or []
+        en_ints = ov.get("interactions") or []
+        if len(ru_ints) == len(en_ints):
+            for ru_int, en_int in zip(ru_ints, en_ints):
+                for field in ("with", "note", "severity"):
+                    if en_int.get(field):
+                        ru_int[field] = en_int[field]
+
+    index.setdefault("_meta", {})["source"] = (
+        "generated by scripts/build_en_site.py from data_index.json + data_en.json"
+    )
+    out_path = os.path.join(EN_DIR, "data_index_en.json")
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(index, f, ensure_ascii=False, indent=1)
+    print(f"  data_index_en.json: полей переведено {translated}")
+    return out_path
 
 
 def add_lang_meta(html):
@@ -437,11 +628,29 @@ def process_html(src_path, dst_path, en_dict, ru_to_en, depth):
     # 5. Перевод data-i18n-placeholder (значение атрибута) — применяем статически
     html = translate_attr_value(html, "data-i18n-placeholder", en_dict)
 
+    # 5b. title / aria-label / alt / data-tooltip: подставить перевод в сам
+    #     атрибут, пока маркер data-i18n-* ещё не снят (PROD-03)
+    html = translate_marker_attrs(html, en_dict)
+
     # 6. SEO-02: перевести <title>, description, og:title, og:description по ru->en map
     html = translate_head_tags(html, ru_to_en)
 
+    # 6b. Прочие content="..." (apple-mobile-web-app-title, twitter:*)
+    html = translate_content_values(html, ru_to_en)
+
+    # 6c. Строковые значения JSON-LD (name, description), inLanguage ru->en
+    html = translate_jsonld(html, ru_to_en)
+
     # 7. SEO-03: og:locale ru_RU -> en_US
     html = fix_og_locale(html)
+
+    # 7b. Комментарии с кириллицей — удалить (PROD-03: EN без русского)
+    html = strip_russian_comments(html)
+
+    # 7c. trends.html читает data_index.json, где названия по-русски;
+    #     на EN-странице переключаем на сгенерированный EN-индекс
+    if os.path.basename(src_path) == "trends.html":
+        html = html.replace("data_index.json", "data_index_en.json")
 
     # 8. Удаляем все data-i18n-* маркеры (перевод уже применён статически)
     html = strip_i18n_markers(html)
@@ -463,6 +672,9 @@ def main():
     print(f"Извлечено переводов EN: {len(en_dict)}, RU: {len(ru_dict)}, ru->en map: {len(ru_to_en)}")
 
     os.makedirs(EN_SUP_DIR, exist_ok=True)
+
+    # EN-индекс для trends.html (названия и категории добавок по-английски)
+    build_en_data_index()
 
     # Корневые страницы docs/*.html -> docs/en/*.html (глубина 1 -> ../)
     root_htmls = glob.glob(os.path.join(DOCS, "*.html"))

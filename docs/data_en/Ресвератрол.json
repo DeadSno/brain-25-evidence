@@ -8,7 +8,7 @@
   "Ресвератрол": {
    "about": "Grape polyphenol: improves biomarkers (lipids, glucose), clinical value not proven.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "Resveratrol is a polyphenol from grapes. There is a lot of data on biomarkers (lipids, inflammation, oxidative stress, insulin resistance), but clinical outcomes are often insignificant. Bioavailability is low (rapidly metabolized). Doses in RCT are often very high (500-1500 mg/day), in dietary supplements - 50-100 mg. For obesity/type 2 diabetes: data available. For cardiovascular outcomes: effect not proven. 'French paradox' - marketing.",
    "course": "—",
    "dosage": "100-500 mg",

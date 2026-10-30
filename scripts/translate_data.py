@@ -36,6 +36,7 @@ logs/translate_cache_ru_en.json (каталог в .gitignore): повторны
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
 import re
 import sys
@@ -274,6 +275,16 @@ CATEGORY_EN = {
     "Мышцы": "Muscles",
     "Критические состояния": "Critical Care",
     "Гормоны": "Hormones",
+    # FIX-67 унифицировал категории в data.json до 12 штук; старые
+    # гранулярные названия остаются выше для совместимости кеша, новые
+    # обязаны совпадать с полем category в docs/data_en.json.
+    "Прочее": "Other",
+    "Кости и суставы": "Bones & Joints",
+    "Стресс и настроение": "Stress & Mood",
+    "Спорт и производительность": "Sports & Performance",
+    "Сердце и сосуды": "Heart & Blood Vessels",
+    "ЖКТ и пищеварение": "GI Tract & Digestion",
+    "Красота": "Beauty",
 }
 
 # Рваные формы выпуска: в data.json есть обрывки редакторского текста
@@ -514,6 +525,103 @@ TEXT_FIELDS = [
 ]
 LIST_FIELDS = ["effects", "forms"]
 
+# ── ручные правки машинного перевода (MKT-07, FIX-68) ───────────────────
+# Кеш переводчика не трогаем: правим уже готовый английский текст в
+# оверлее, поэтому повторный прогон без сети даёт тот же результат.
+# Ключ — (id карточки, поле), значение — список пар «что заменить» ->
+# «на что заменить». Если подстрока не найдена, сборка падает: значит
+# исходный перевод изменился и правку надо перепроверить вручную.
+MT_FIXES = {
+    # «приём» — это intake/dose, а не reception
+    ("Магний", "who_needs"): [
+        ("Refined nutrition, intense training",
+         "Processed food, intense training"),
+    ],
+    # «слабит» — laxative effect, а не weakens
+    ("Магний", "how_to_choose"): [
+        ("oxide is cheap, poorly absorbed, weakens.",
+         "oxide is cheap, poorly absorbed and has a laxative effect."),
+    ],
+    # «на банке» — on the label, а не on the can
+    ("Омега-3", "how_to_choose"): [
+        ("On the can there are mg of EPA+DHA",
+         "Look for mg of EPA+DHA on the label"),
+    ],
+    # фосфосома -> phytosome (липосомальная форма куркумина)
+    ("Куркумин", "how_to_choose"): [
+        ("phosphosome", "phytosome"),
+    ],
+    # «решают» — make the difference, а не decide
+    ("Ашваганда", "myths"): [
+        ("withanolides decide.", "withanolides make the difference."),
+    ],
+    # «не определён» — inconclusive, а не undecided
+    ("ГАБА", "who_needs"): [
+        ("Undecided: a review of 14 RCTs provided limited evidence",
+         "Inconclusive: a review of 14 RCTs found limited evidence"),
+    ],
+    # «вопрос депрессии решает врач» — decide by the doctor звучит машинно
+    ("5-HTP", "who_needs"): [
+        ("The issue of depression is decided by the doctor; self-administration is not indicated",
+         "Depression is a matter for the doctor; self-treatment is not indicated"),
+    ],
+}
+
+
+# ── группа категории (совпадает с add_category_group.py и script.js) ────
+# Поле category_group пишут не только в data_en.json, но и в пофайловые
+# оверлеи; раньше его добавлял отдельный скрипт, из-за чего повторный
+# прогон translate_data.py молча терял поле. Теперь считаем здесь.
+CAT_GROUPS_EN = [
+    ("gut", ["gi", "digest", "stomach", "intestinal", "gut"]),
+    ("cardio", ["heart", "vessel", "blood", "kidney", "urogen", "vein", "pressure"]),
+    ("bone", ["bone", "joint", "mineral", "skin", "osteo"]),
+    ("liver", ["liver"]),
+    ("brain", ["brain", "cogn", "neurolog", "nerv", "psych", "sleep", "mood",
+               "stress", "adaptogen", "memor", "dement", "mental", "depress"]),
+    ("immune", ["immune", "immunity", "ori", "antioxid", "inflamm", "mushroom", "flu"]),
+    ("metab", ["metabol", "hormon", "energ", "sexual", "perform", "diabet",
+               "cholesterol", "weight", "insulin"]),
+    ("sport", ["sport", "muscle", "endur", "vigor"]),
+    ("women", ["pregnan", "women", "pcos", "children"]),
+    ("vision", ["vision", "eye", "retin", "visual"]),
+    ("general", ["general", "aging", "longev", "geriatr"]),
+    ("critical", ["critical", "resusc", "intensiv"]),
+]
+
+
+def category_group_en(category: str) -> str:
+    s = str(category or "").lower()
+    head = re.split(r"[/,]|[ ]и[ ]", s)[0].strip()
+    for group, keys in CAT_GROUPS_EN:
+        if any(k in head for k in keys):
+            return group
+    for group, keys in CAT_GROUPS_EN:
+        if any(k in s for k in keys):
+            return group
+    return "neutral"
+
+
+def apply_mt_fixes(item, cid):
+    """Применить MT_FIXES к собранной карточке оверлея."""
+    for (card_id, field), pairs in MT_FIXES.items():
+        if card_id != cid:
+            continue
+        text = item.get(field)
+        if not text:
+            raise SystemExit(
+                "MT_FIXES: у карточки %r нет поля %r" % (cid, field)
+            )
+        for old, new in pairs:
+            if old not in text:
+                raise SystemExit(
+                    "MT_FIXES: в %s.%s не найдено %r — перевод изменился, "
+                    "правку надо перепроверить" % (cid, field, old)
+                )
+            text = text.replace(old, new)
+        item[field] = text
+    return item
+
 
 def load_cards():
     raw = json.loads(DATA_FILE.read_text(encoding="utf-8"))
@@ -553,7 +661,24 @@ def collect_texts(cards):
     return texts
 
 
+def load_prev_overlay():
+    """Прошлый docs/data_en.json — источник полей, которых нет в этом скрипте.
+
+    Часть полей оверлея (category_group, upper_limit_num/unit,
+    pregnancy_contraindicated) добавляют другие скрипты и миграции.
+    Без этого повторный прогон молча их терял: карточки на сайте
+    переставали группироваться, а структурированный верхний предел
+    пропадал из карточек.
+    """
+    try:
+        raw = json.loads(OUT_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return raw.get("supplements") or {}
+
+
 def build_overlay(cards, tr: Translator):
+    prev_overlay = load_prev_overlay()
     cards = [c for c in cards if c.get("id")]
     texts = collect_texts(cards)
     table = tr.translate_many(texts)
@@ -572,6 +697,7 @@ def build_overlay(cards, tr: Translator):
         item = {"name": name_en, "title": name_en}
         if c.get("category"):
             item["category"] = category_en(c["category"])
+            item["category_group"] = category_group_en(item["category"])
         if c.get("verdict"):
             v = VERDICT_EN.get(str(c["verdict"]).strip())
             if not v:
@@ -599,13 +725,18 @@ def build_overlay(cards, tr: Translator):
                 "severity": it.get("severity"),
                 "note": t(it.get("note")),
             })
-        if inters:
-            item["interactions"] = inters
+        # Пустой список тоже пишем: карточки в JS проверяют Array.isArray,
+        # а пропуск поля заставлял их падать в fallback.
+        item["interactions"] = inters
         for f in ("synergists", "antagonists"):
             vals = c.get(f) or []
             if vals:
                 item[f] = [SYNERGIST_EN.get(str(v)) or NAME_EN.get(str(v)) or t(v) for v in vals]
-        out[cid] = item
+        # Поля, которых нет в этом скрипте, берём из прошлого оверлея:
+        # иначе повторный прогон их теряет (см. load_prev_overlay).
+        for key, value in (prev_overlay.get(cid) or {}).items():
+            item.setdefault(key, value)
+        out[cid] = apply_mt_fixes(item, cid)
     return out
 
 
@@ -618,10 +749,9 @@ def emit_per_card(overlay):
     for cid, item in overlay.items():
         payload = {
             "_meta": {
-                "generated": "2026-10-29",
-                "source": "docs/data.json",
-                "translator": "google-translate-free",
                 "card": cid,
+                "generated": datetime.date.today().isoformat(),
+                "source": "docs/data_en.json",
             },
             "supplements": {cid: item},
         }

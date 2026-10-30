@@ -27,7 +27,7 @@
 <meta name="theme-color" content="#1c1c1e" media="(prefers-color-scheme: dark)">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="БАДы">
+    <meta name="apple-mobile-web-app-title" content="Supplements">
     <link rel="apple-touch-icon" href="../../icons/192.png">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
     <script>
@@ -39,7 +39,7 @@
     </script>
     <link rel="stylesheet" href="../../style.min.css?v=473">
     <script src="../../version.js?v=312" defer></script>
-    <script src="../../i18n.js?v=25" defer></script>
+    <script src="../../i18n.js?v=26" defer></script>
     <script src="../../pwa.js?v=284" defer></script>
 <script src="../../share.js?v=2" defer></script>
     <script type="application/ld+json">
@@ -53,7 +53,7 @@
         "@type": "Drug",
         "name": "Шатавари",
         "description": "Классика аюрведы для женского здоровья. Основное применение — стимуляция лактации у кормящих матерей.",
-        "category": "Общее"
+        "category": "Прочее"
       }
     }
     </script>
@@ -66,13 +66,12 @@
   <div class="trustbar">🧬 Open data · Free · No ads</div>
   <header class="top">
     <div class="site-title"><a href="../../index.html"><span class="h1-emoji">🧠</span> brain-25-evidence</a></div>
-    <nav class="actions">
+    <nav class="actions" aria-label="Main navigation">
       <a class="btn c-feedback" href="../../feedback.html">💬 Feedback</a>
       <a class="btn c-support" href="../../support.html">💚 Support us</a>
-      <!-- FIX-75: aria-label у #themeBtn ставит скрипт темы (t("a11y.themeToDark") /
-           t("a11y.themeToLight")) — статический атрибут перетирался и ломал EN-гейт. -->
+      
       <button class="btn c-theme" id="themeBtn">🌞 Светлая тема</button>
-      <select id="langSelect" class="lang-select"><option value="ru">RU</option><option value="en">EN</option></select>
+      <select id="langSelect" class="lang-select" aria-label="Switch language"><option value="ru">RU</option><option value="en">EN</option></select>
       <button class="btn c-random" id="randomBtn">🎲 Surprise me</button>
     </nav>
   </header>
@@ -88,12 +87,12 @@
 
     <div class="sup-header">
         <h2><span data-sup="name">Шатавари</span></h2>
-        <span class="grade-badge" style="background:var(--grade-c-fill)"><abbr data-i18n-vars='{"g": "C"}' data-tooltip="Грейд C">Grade {g}</abbr></span>
+        <span class="grade-badge" style="background:var(--grade-c-fill)"><abbr data-i18n-vars='{"g": "C"}' data-tooltip="Grade C — evidence scale (see glossary.html)" title="Grade A-D — the evidence scale (see glossary.html)">Grade C</abbr></span>
         
         <span class="verdict">— <span data-sup="verdict">зависит от контекста</span></span>
-        <button class="btn btn-cite" type="button" id="citeBtn" aria-label="Цитировать Шатавари">📋 Cite</button>
+        <button class="btn btn-cite" type="button" id="citeBtn" aria-label="Cite the supplement description">📋 Cite</button>
         <span id="citeTooltip" class="cite-tooltip" role="tooltip" aria-hidden="true">✓ Copied!</span>
-        <button class="btn btn-tts" type="button" id="ttsBtn" aria-label="Прослушать Шатавари">🔊 Listen</button>
+        <button class="btn btn-tts" type="button" id="ttsBtn" aria-label="Listen to the supplement description">🔊 Listen</button>
     </div>
 
     
@@ -120,7 +119,7 @@
     <div class="sup-section">
         <h2>Metrics</h2>
         <p><b>Science index:</b> 8 · <b>RCTs:</b> 8 · <b>Meta-analyses:</b> 0</p>
-        <p><b>Category:</b> <span data-sup="category">Общее</span></p>
+        <p><b>Category:</b> <span data-sup="category">Прочее</span></p>
     </div>
 
     <div class="sup-section">
@@ -165,7 +164,7 @@
             <a href="https://www.wildberries.ru/catalog/0/search.aspx?search=%D0%A8%D0%B0%D1%82%D0%B0%D0%B2%D0%B0%D1%80%D0%B8" target="_blank" rel="nofollow noopener" class="shop-btn">WB ↗</a>
         </div>
         <div class="shop-look">
-            <strong>What to look for when buying:</strong> <span data-sup="shopLook"><span data-i18n-vars='{"form": "экстракт (сапонины 20-40%)"}'>Look for the “{form}” form on the label, check the dosage and look for a quality certificate (GMP/ISO).</span></span>
+            <strong>What to look for when buying:</strong> <span data-sup="shopLook"><span data-i18n-vars='{"form": "экстракт (сапонины 20-40%)"}'>Look for the “экстракт (сапонины 20-40%)” form on the label, check the dosage and look for a quality certificate (GMP/ISO).</span></span>
         </div>
     </div>
     
@@ -250,9 +249,6 @@
 
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-  // v5.4.0 (dark-first): тёмная тема — это ОТСУТСТВИЕ класса light.
-  // Раньше здесь стояло add('dark'), и тема задавалась явно; теперь
-  // light добавляется только когда пользователь выбрал светлую.
   var light = localStorage.getItem('theme') === 'light';
   if (light) { document.body.classList.add('light'); document.documentElement.classList.add('light'); }
   var b = document.getElementById('themeBtn');
@@ -269,10 +265,8 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 </script>
 
-<!-- v5.6.2: cookie-согласие + Яндекс.Метрика (счётчик 112465667).
-     Метрика грузится ТОЛЬКО после нажатия «Принять»: до согласия
-     ни одного запроса к mc.yandex.ru не происходит. -->
-<div id="cookieBanner" role="dialog" hidden>
+
+<div id="cookieBanner" role="dialog" hidden aria-label="Cookie consent">
   <div class="cb-text">
     <span>We use cookies and Yandex.Metrica to understand which materials are useful. Analytics is enabled only after your consent.</span>
     <a href="../../privacy.html">Privacy policy</a>
@@ -286,14 +280,12 @@ document.addEventListener('DOMContentLoaded', function () {
 <script src="../../metrika.js?v=1"></script>
 <script>initCookieBanner();</script>
 <script>
-// Кнопка «+ Сравнить»: сохраняет id в localStorage, тост + авто-переход на сравнение.
 (function () {
   var btn = document.querySelector('.cmp-add');
   if (!btn) return;
   var id = btn.getAttribute('data-cmp');
   function showToast(msg) {
     var t = document.createElement('div');
-    // A11Y-12: тост объявляется скринридером (role="status" + aria-live)
     t.setAttribute('role', 'status');
     t.setAttribute('aria-live', 'polite');
     t.textContent = msg;
@@ -306,9 +298,6 @@ document.addEventListener('DOMContentLoaded', function () {
     }, 2000);
   }
   btn.addEventListener('click', function (e) {
-    // SE2-04: элемент — ссылка, поэтому навигация работает и без JS.
-    // Перехватываем только обычный левый клик без модификаторов, чтобы
-    // успеть записать id в localStorage перед переходом.
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
     e.preventDefault();
     var arr = [];
@@ -324,8 +313,6 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 })();
 
-// FIX-74: подпись счётчика собирается через t(), поэтому число источников
-// склоняется по-русски и не склоняется по-английски.
 function pmidWord(n) {
   if (LOCALE === 'ru') {
     var d = n % 10, dd = n % 100;
@@ -336,7 +323,6 @@ function pmidWord(n) {
   return n === 1 ? t('sup.pmidOne') : t('sup.pmidMany');
 }
 
-// Count-up анимация для PMID-счётчика (IntersectionObserver + requestAnimationFrame)
 (function(){
   var badge = document.querySelector('.pmid-badge[data-target]');
   if(!badge) return;
@@ -360,7 +346,6 @@ function pmidWord(n) {
   obs.observe(badge);
 })();
 
-// Кнопка «Цитировать»: копирует цитирование в формате APA в буфер обмена
 (function(){
   var btn = document.getElementById('citeBtn');
   var tip = document.getElementById('citeTooltip');
@@ -370,7 +355,6 @@ function pmidWord(n) {
   btn.onclick = function(){
     var text = 'brain-25-evidence. (2026). ' + name + '. Retrieved from ' + url;
     function citetip(ok){
-      // I18N-02: строки тултипа вынесены в словарь i18n.js
       tip.textContent = ok ? t('cite.copied') : t('cite.copyFailed');
       tip.setAttribute('aria-hidden','false');
       setTimeout(function(){ tip.setAttribute('aria-hidden','true'); }, 2000);
@@ -387,28 +371,22 @@ function pmidWord(n) {
       } catch(e) { citetip(false); }
     }
     if(navigator.clipboard && navigator.clipboard.writeText){
-      // FIX-SPRINT B2: промис без catch давал необработанную ошибку
-      // в консоли, когда браузер отводил writeText (headless, права).
       navigator.clipboard.writeText(text).then(function(){ citetip(true); }).catch(citeFallback);
     } else { citeFallback(); }
   };
 })();
 
-// Кнопка «Прослушать»: TTS через Web Speech API
 (function(){
   var btn = document.getElementById('ttsBtn');
   if(!btn) return;
   if(!window.speechSynthesis){ btn.style.display = 'none'; return; }  
-  var currentUtterance = null; // CWV-05: текущее utterance (сбрасывается в onend/onerror)
+  var currentUtterance = null;
   var name = "Шатавари";
   var effects = ["Лактация", "Женское здоровье", "Пищеварение"];
   btn.onclick = function(){
     var ttsLang = 'ru';
     if (typeof LOCALE !== 'undefined' && LOCALE) ttsLang = LOCALE;
     if (ttsLang === 'ru') ttsLang = 'ru' + '-RU';
-    // CWV-05: не копим устаревшие utterance. Повторный клик гасит начатую
-    // речь, а ссылка сбрасывается, когда utterance доиграл или упал —
-    // иначе SpeechSynthesis удерживает его (и слушателей) в памяти.
     if (currentUtterance) window.speechSynthesis.cancel();
     var utterance = new SpeechSynthesisUtterance(name + (effects ? ', ' + effects : ''));
     utterance.lang = ttsLang;
@@ -419,14 +397,6 @@ function pmidWord(n) {
   };
 })();
 
-// Кнопка «🎲 Удиви меня»: случайная добавка из каталога.
-// Список страниц берём из sitemap.xml — там уже готовые URL по slug
-// (sup/magniy.html). Раньше здесь собирались d.id из data.json и
-// открывался 'sup/' + id + '.html'; id — отображаемое имя (кириллица),
-// а файлы называются по slug, плюс на этой странице добавлялся лишний
-// префикс sup/, потому что страница уже лежит в sup/. Кнопка вела на
-// 404 всегда. slugify живёт в Python (scripts/build_sup.py) и в JS
-// не дублируется.
 (function(){
   var btn = document.getElementById('randomBtn');
   if(!btn) return;

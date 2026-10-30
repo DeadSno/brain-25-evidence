@@ -55,7 +55,7 @@
    "title": "5-HTP",
    "upper_limit": "No formal UL listed - no toxicity data available.",
    "verdict": "not confirmed",
-   "who_needs": "The issue of depression is decided by the doctor; self-administration is not indicated - RCT quality is low, risk of serotonin syndrome with SSRI/MAOI."
+   "who_needs": "Depression is a matter for the doctor; self-treatment is not indicated - RCT quality is low, risk of serotonin syndrome with SSRI/MAOI."
   },
   "Alpha-GPC": {
    "about": "Acetylcholine precursor: for dementia - weak plus; in healthy people, 315-630 mg improves Stroop after an hour.",
@@ -242,7 +242,7 @@
   "B2": {
    "about": "Riboflavin (B2): 400 mg/day for 3 months significantly reduces the frequency, duration and pain of migraine (MA 2022); Vegans have a risk of deficiency.",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "Water soluble; There are no significant AEs reported in the abstracts at 400 mg/day.",
    "course": "3 months according to the MA 2022 scheme, then according to dynamics.",
    "dosage": "400 mg/day for migraine prevention (3 months).",
@@ -281,7 +281,7 @@
   "B3": {
    "about": "Nicotinamide (form B3): reduces the risk of non-melanoma skin cancer in people with a history of it (RR 0.50, MA 2022); the effect is not shown in healthy people.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "Increased risk of GI AEs (MA 2022); niacin forms give flushing; if there is a history of skin cancer, a doctor’s prescription.",
    "course": "Long-term, as long as prevention is relevant (according to RCT schemes in MA 2022).",
    "dosage": "No data",
@@ -320,7 +320,7 @@
   "B5": {
    "about": "Pantothenic acid (B5): the benefits of dietary supplements have not been confirmed in abstracts; deficiency - in spinal cord injuries; topical dexpanthenol is no better than others.",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "The safety of high doses is not reported in the abstracts; In case of SM injuries, the nutritional picture is complex.",
    "course": "Not installed.",
    "dosage": "No data: B5 dietary supplement has not been studied in abstracts.",
@@ -458,7 +458,7 @@
   "BCAA": {
    "about": "Leucine/isoleucine/valine: there is no sports effect with enough protein; niche - hepatic encephalopathy.",
    "category": "Other",
-   "category_group": "liver",
+   "category_group": "neutral",
    "caution": "BCAA (leucine/isoleucine/valine). For hepatic encephalopathy in cirrhosis: 4 Cochrane reviews show effectiveness. For sports: meta-analyses are inconsistent - many show no clinically significant effect. For sarcopenia in cirrhosis: data available. For oncology/surgical: limited data.",
    "course": "—",
    "dosage": "5-10 g",
@@ -600,7 +600,7 @@
   "D-манноза": {
    "about": "Sugar that blocks E. coli adhesion: in case of recurrent UTIs, the data are contradictory, fresh LA is zero.",
    "category": "Other",
-   "category_group": "cardio",
+   "category_group": "neutral",
    "caution": "D-mannose is a simple sugar. Popular for preventing urinary tract infections (especially recurrent UTIs). Mechanism: prevents the adhesion of E. coli to the epithelium of the bladder. Selected RCTs show comparable efficacy to antibiotic prophylaxis, but there are NO systematic reviews in PubMed. Dose: 1-2 g/day. Safe. High-quality meta-analyses are needed.",
    "course": "—",
    "dosage": "2 g/day",
@@ -766,7 +766,7 @@
   "HMB": {
    "about": "HMB is a metabolite of leucine: preserves muscle in cancer patients (review 2022) and increases walking speed in sarcopenia with exercise (MA 2024).",
    "category": "Sports & Performance",
-   "category_group": "sport",
+   "category_group": "metab",
    "caution": "In reviews, safety was comparable to placebo; the effects are concentrated in clinical groups—do not exaggerate expectations in healthy people.",
    "course": "Weeks to months, along with a training program or nutritional support.",
    "dosage": "Ca-HMB 3 g/day (80% of studies in SR 2022).",
@@ -919,7 +919,7 @@
   "L-цитруллин": {
    "about": "Precursor of arginine and NO: increases arginine in plasma, gives a sports “pump”; does not reduce pressure.",
    "category": "Sports & Performance",
-   "category_group": "sport",
+   "category_group": "metab",
    "caution": "L-citrulline is a precursor of arginine and nitric oxide (NO). More effective than arginine itself (not metabolized into GI, raises arginine levels better). For blood pressure: meta-analyses show a modest reduction. For sports: improved performance and recovery. For erectile function: there is data. For preeclampsia: data available. Dose: 3-6 g/day. Safe.",
    "course": "as needed",
    "dosage": "6-8 g",
@@ -1123,7 +1123,7 @@
   "NMN": {
    "about": "The precursor of NAD+ is the “molecule of youth”; does not improve metabolism, strength and muscles in humans.",
    "category": "Other",
-   "category_group": "gut",
+   "category_group": "neutral",
    "caution": "NMN (nicotinamide mononucleotide) is a precursor to NAD+. For safety: data available (42514320) - good tolerability. For glucose and lipid metabolism: mixed data (39531138). For muscle mass: limited data (40275690). Most of the data are short-term RCTs. Long-term effects have not been studied. NOT proven to be effective for 'anti-aging' in humans.",
    "course": "—",
    "dosage": "250-1000 mg",
@@ -1165,7 +1165,7 @@
   "PABA": {
    "about": "PABA as a supplement has not been confirmed: the only oral RCT is PABA potassium salt 12 g/day for systemic scleroderma, there is no difference with placebo.",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "In the RCT, 18 patients on the active substance and 6 on placebo withdrew due to adverse reactions: gastrointestinal intolerance and headache.",
    "course": "in RCT - 48 weeks of continuous use; there are no other schemes in the pool",
    "dosage": "No data",
@@ -1337,7 +1337,7 @@
   "Аланин": {
    "about": "Meta-analysis in the pool - on β-alanine, which is a different substance than α-alanine; There is no data on α-alanine itself.",
    "category": "Sports & Performance",
-   "category_group": "sport",
+   "category_group": "metab",
    "caution": "The pool mixes three topics: β-alanine for endurance, antidepressants and nutrition for female athletes; Alanine itself has not been studied.",
    "course": "abstracts indicate only chronic use; specific duration not specified",
    "dosage": "The meta-analysis noted that the total amount of β-alanine taken did not modify the effect; specific doses are not given in abstracts.",
@@ -1635,7 +1635,7 @@
      "weak"
     ]
    ],
-   "myths": "“Works immediately like a tranquilizer” - the effect is cumulative. “Any extract is the same” - withanolides decide.",
+   "myths": "“Works immediately like a tranquilizer” - the effect is cumulative. “Any extract is the same” - withanolides make the difference.",
    "name": "Ashwagandha",
    "onset": "Anxiety and sleep - 4-8 weeks; cortisol - 2-4 weeks.",
    "title": "Ashwagandha",
@@ -1703,7 +1703,7 @@
   "Берберин": {
    "about": "Alkaloid: reduces sugar, improves insulin sensitivity.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "Berberine is an alkaloid from plants. For glycemic control: Meta-analyses show comparable efficacy to metformin in some RCTs. For lipids: moderate reduction. For obesity and liver disease (NAFLD): data available. Dose: 500 mg 2-3 times a day. Side effects: gastrointestinal. Caution: CYP3A4 inhibitor - interacts with medications.",
    "course": "—",
    "dosage": "500 mg 2-3 times a day before meals",
@@ -1763,7 +1763,7 @@
   "Бета-аланин": {
    "about": "Builds carnosine - a proton buffer in the muscle: support for work for 1-4 minutes; There is no effect on strength and VO2max.",
    "category": "Sports & Performance",
-   "category_group": "sport",
+   "category_group": "metab",
    "caution": "Effect ONLY on activity 1-4 minutes (anaerobic threshold). Increases carnosine in muscles. Side effect: paresthesia (skin tingling) - can be solved by splitting the dose (≤1.6 g per dose). Optimum: 4-6 g/day, 4-6 weeks.",
    "course": "4+ weeks (carnosine accumulation)",
    "dosage": "3.2-6.4 g",
@@ -1805,7 +1805,7 @@
   "Бета-глюканы овса": {
    "about": "Oat Soluble Fiber: Lowers LDL and cholesterol when high; FDA/EFSA approved.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "Oat beta-glucans are soluble fiber. FDA health claim (USA) officially approved: 'soluble fiber from oats may reduce the risk of CVD by lowering cholesterol'. A meta-analysis (35631184) confirms a decrease in LDL in hypercholesterolemic individuals. The effect is dose dependent: optimum 3+ g/day. For glycemic control: data available. Safe.",
    "course": "—",
    "dosage": "3 g/day (EFSA climate)",
@@ -1847,7 +1847,7 @@
   "Бетаин": {
    "about": "Betaine moderately increases maximum strength, primarily in the legs, but at 4 g/day and longer it raises total cholesterol.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "At 4 g/day and longer, total cholesterol increases by 0.34 mmol/l; Data on efficacy and safety in the elderly are still insufficient.",
    "course": "From 7 days for power effects; in lipid metabolism studies - from 6 to 24 weeks.",
    "dosage": "No data",
@@ -1893,7 +1893,7 @@
   "Биотин": {
    "about": "Vitamin B7: useful only in cases of deficiency; in healthy people it has not been proven for hair/nails; distorts analyses.",
    "category": "Beauty",
-   "category_group": "bone",
+   "category_group": "neutral",
    "caution": "Biotin (vitamin B7, vitamin H). There are NO systematic reviews or meta-analyses on clinical effects in healthy people. Biotin deficiency is rare (only with genetic diseases, long-term parenteral nutrition, consumption of raw egg whites). In healthy people with normal levels - supplements have no proven effect on hair/nails/skin. Side effects: distortion of laboratory tests (troponin, thyroid hormones).",
    "course": "—",
    "dosage": "30-100 mcg",
@@ -1980,7 +1980,7 @@
   "Босвеллия": {
    "about": "Indian Frankincense: Acids inhibit 5-LOX; pain and stiffness are lower with osteoarthritis.",
    "category": "Other",
-   "category_group": "immune",
+   "category_group": "neutral",
    "caution": "Boswellia serrata - 'Indian incense'. For osteoarthritis: Aflapin standardized extract (38365549) shows improvement in pain/function. For inflammation: Inhibits 5-lipoxygenase (5-LOX), an alternative to NSAIDs. For asthma/IBD: limited data. There is little data (2 abstracts in the database). A standardized extract with ≥30% boswellic acids is required. Dose: 100-250 mg 2-3 times/day.",
    "course": "—",
    "dosage": "300-500 mg",
@@ -2181,7 +2181,7 @@
   "Витамин A": {
    "about": "Vitamin A is fat soluble and is needed for vision, skin and immunity; data on dietary supplements are mainly about correction of deficiency, and not about “improvement” in healthy people.",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "Fat soluble - accumulates, ESPEN warns of potential toxicity; without monitoring status, high doses are not justified.",
    "course": "Course on Confirmed Deficiency with Reassessment of Status (ESPEN 2022).",
    "dosage": "No data",
@@ -2535,7 +2535,7 @@
    "title": "GABA",
    "upper_limit": "No formal UL listed - no toxicity data available.",
    "verdict": "not confirmed",
-   "who_needs": "Undecided: a review of 14 RCTs provided limited evidence for stress and very limited evidence for sleep; healthy no."
+   "who_needs": "Inconclusive: a review of 14 RCTs found limited evidence for stress and very limited evidence for sleep; healthy no."
   },
   "Гиалуроновая кислота": {
    "about": "Polysaccharide of joints and skin; works in the form of injections for arthrosis, there is no data available orally.",
@@ -2585,7 +2585,7 @@
   "Гимнема": {
    "about": "Ayurvedic herb for diabetes. There are RCT (small samples), the effect on glycemia is modest - a decrease in HbA1c by 0.5-1%. Does not replace metformin.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "In type 2 diabetes - may increase the effect of metformin/insulin and the risk of hypoglycemia. Sugar monitoring is mandatory. Does not replace therapy. During pregnancy - avoid.",
    "course": "4-12 weeks",
    "dosage": "400-600 mg",
@@ -2755,7 +2755,7 @@
   "Глутамин": {
    "about": "Conditionally essential amino acid; in intensive care, the effect is controversial; there are no data on outcomes for sports/muscles.",
    "category": "Other",
-   "category_group": "critical",
+   "category_group": "neutral",
    "caution": "For critical care (ICU, burns): Cochrane shows CLEAR effect - some RCTs are positive, others are not. For prematurity: Cochrane showed no benefit. For sports/immunity after exercise: no systematic data with clinical outcomes. It is safe orally, but the effect is questionable outside the ICU.",
    "course": "—",
    "dosage": "5-10 g",
@@ -2803,7 +2803,7 @@
   "Глутатион": {
    "about": "The main intracellular antioxidant. The problem is poor absorption when taken orally. NAC works indirectly - as a predecessor.",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "Oral glutathione is poorly absorbed—most is destroyed in the GI. The liposomal form is better. IV glutathione - only in the clinic (used in cosmetology, but its effectiveness in skin whitening has not been confirmed). Avoid during pregnancy without advice.",
    "course": "8-12 weeks; the effect orally is weak",
    "dosage": "500-1000 mg",
@@ -3045,7 +3045,7 @@
     "Magnesium"
    ],
    "category": "Other",
-   "category_group": "cardio",
+   "category_group": "neutral",
    "caution": "The effect depends on the INITIAL ferritin level. Healthy people with normal Fe have little benefit. In case of anemia or deficiency - significant. GI side effects (constipation, nausea) are frequent. Pregnancy: WHO routine recommendation.",
    "course": "supervised courses",
    "dosage": "No data",
@@ -3387,7 +3387,7 @@
   "Йохимбин": {
    "about": "Alpha-2 blocker: there is an effect for ED (old MA), but the price is blood pressure, pulse, impulsivity.",
    "category": "Women's Health",
-   "category_group": "metab",
+   "category_group": "women",
    "caution": "Yohimbine (alpha-2 adrenergic blocker) from Pausinystalia yohimbe. Historically used for erectile dysfunction. The FDA approved it in the 1990s, but research stopped after Viagra was introduced in 1998. There are NO contemporary systematic reviews. Serious side effects: tachycardia, anxiety, increased blood pressure. Interacts with many medications. In the EU and Canada it is prohibited as a dietary supplement. Not recommended without medical supervision.",
    "course": "—",
    "dosage": "2.5-10 mg",
@@ -3587,7 +3587,7 @@
   "Кверцетин": {
    "about": "Flavonoid: moderately reduces systolic blood pressure; the effect on endurance is trivial.",
    "category": "Other",
-   "category_group": "immune",
+   "category_group": "neutral",
    "caution": "Quercetin is a flavonoid from onions/apples. For blood pressure: a meta-analysis (35948195) shows a moderate decrease. For cardiometabolic factors: improvement of markers (umbrella review 37654199). For endurance: data available (22805526). For hyperuricemia/gout: data available (41514376). Bioavailability is low - forms with enhancers (piperine, phospholipids) are needed. Dose: 500-1000 mg/day.",
    "course": "—",
    "dosage": "500-1000 mg",
@@ -3640,7 +3640,7 @@
   "Клюква": {
    "about": "Cranberries and UTIs: prevention of relapses in women - minus 26%; treatment - no RCT; the effect is limited.",
    "category": "Other",
-   "category_group": "cardio",
+   "category_group": "neutral",
    "caution": "Cranberry (Vaccinium macrocarpon). For the prevention of urinary tract infections: Previously considered effective (proanthocyanidins prevent bacterial adhesion), but current meta-analyses show limited effectiveness. For pressure: data are very limited. There is little data (only 2 abstracts in the database).",
    "course": "—",
    "dosage": "36 mg PAC/day",
@@ -3728,7 +3728,7 @@
   "Кордицепс": {
    "about": "TCM fungus: CKD has lower creatinine/proteinuria; Metabolism is better after transplantation.",
    "category": "Other",
-   "category_group": "cardio",
+   "category_group": "neutral",
    "caution": "Cordyceps sinensis is a mushroom from traditional Chinese medicine. For CKD: 2 Cochrane reviews (25519252, 26457607) show improvement in renal function as an adjuvant to standard therapy. For kidney transplant recipients: data available. For endurance: limited data (individual RCTs, not systematically compiled). For pulmonary diseases: limited data. Expensive drug, often counterfeited.",
    "course": "—",
    "dosage": "1-3 g",
@@ -3838,7 +3838,7 @@
   "Креатин": {
    "about": "Most Researched Sports Supplement: Helps muscles recapture ATP, the currency of short, powerful efforts.",
    "category": "Sports & Performance",
-   "category_group": "sport",
+   "category_group": "metab",
    "caution": "The ONLY proven form is CREATINE MONOHYDRATE. HCl/ester/buffer - marketing. Long-term safe in healthy people (ISSN). The myth about the kidneys has been debunked. Water retention of 0.5-2 kg in the first weeks is normal.",
    "course": "permanently, effect from 2-4 weeks",
    "dosage": "3-5 g",
@@ -3929,7 +3929,7 @@
   "Куркумин": {
    "about": "Turmeric polyphenol: inflammation (NF-κB); bioavailability itself is poor.",
    "category": "Other",
-   "category_group": "immune",
+   "category_group": "neutral",
    "caution": "The bioavailability of curcumin is VERY low without enhancers (piperine, liposomes, nanoparticles). Cochrane: Works to maintain remission in ulcerative colitis. For OA: moderate effect. For weight loss/cancer: data are weak. Caution: cholelithiasis, anticoagulants.",
    "course": "courses",
    "dosage": "500 mg with piperine",
@@ -3942,7 +3942,7 @@
     "with piperine"
    ],
    "guidelines": "EFSA: claims not approved; a number of MAs have a modest effect in osteoarthritis (small trials, heterogeneity).",
-   "how_to_choose": "Standardization of 95% curcuminoids + piperine or phosphosome/liquid forms; “turmeric powder in capsule” is weak.",
+   "how_to_choose": "Standardization of 95% curcuminoids + piperine or phytosome/liquid forms; “turmeric powder in capsule” is weak.",
    "interactions": [
     {
      "note": "enhances the effect, risk of bleeding",
@@ -4127,7 +4127,7 @@
   "Лютеин + зеаксантин": {
    "about": "Macular carotenoids: antioxidant; slow down age-related macular degeneration, but do not save you from screens.",
    "category": "Beauty",
-   "category_group": "vision",
+   "category_group": "neutral",
    "caution": "Lutein and zeaxanthin are retinal carotenoids. For age-related macular degeneration (AMD): systematic reviews show improvement in macular pigment and slower progression. For cataracts: risk reduction. For retinopathy of prematurity: Cochrane (40292760). AREDS2 formula (lutein + zeaxanthin) is the standard for AMD. Dose: 10 mg lutein + 2 mg zeaxanthin/day. Safe.",
    "course": "—",
    "dosage": "10+2 mg/day with fats",
@@ -4171,7 +4171,7 @@
   "Магний": {
    "about": "Cofactor of 300+ enzymes: muscles, nerves, sleep. The effect and tolerability depend on the form.",
    "category": "Other",
-   "category_group": "bone",
+   "category_group": "neutral",
    "caution": "Magnesium is an essential mineral. For arterial hypertension: Cochrane (16856052) confirms a decrease in pressure (especially if there is an initial deficiency). For type 2 diabetes: meta-analyses show improvement in HbA1c and insulin resistance. For seizures during pregnancy: data available. For migraine: there is data outside the database. Form matters: citrate/glycinate/malate is better than oxide. Dose: 200-400 mg/day. Caution: renal failure, bradycardia.",
    "course": "constantly when there is a shortage",
    "dosage": "200-400 mg",
@@ -4184,7 +4184,7 @@
     "glycinate"
    ],
    "guidelines": "EFSA: muscle and nervous system function; NIH: deficiency more common after age 70.",
-   "how_to_choose": "Citrate, glycinate, bisglycinate - absorption and tolerability; oxide is cheap, poorly absorbed, weakens.",
+   "how_to_choose": "Citrate, glycinate, bisglycinate - absorption and tolerability; oxide is cheap, poorly absorbed and has a laxative effect.",
    "interactions": [
     {
      "note": "reduces absorption, separate doses for 2-4 hours",
@@ -4226,7 +4226,7 @@
    "upper_limit_num": 350.0,
    "upper_limit_unit": "mg",
    "verdict": "works",
-   "who_needs": "Refined nutrition, intense training, age 60+, deficiency according to analysis."
+   "who_needs": "Processed food, intense training, age 60+, deficiency according to analysis."
   },
   "Майтаке": {
    "about": "Maitake has been studied in animals: both meta-analyses of the polysaccharide were performed on mouse models; there is not a single RCT on humans in the pool.",
@@ -4270,7 +4270,7 @@
   "Мака": {
    "about": "Maca root: sexual function and menopausal symptoms - limited evidence; does not affect hormones.",
    "category": "Women's Health",
-   "category_group": "metab",
+   "category_group": "women",
    "caution": "Maca (Lepidium meyenii) is a root crop native to the Andes. For sexual function: improvement in men and women. For menopausal symptoms: data available. For male fertility: conflicting evidence. There is little data (2 MA). Dose: 1.5-3 g/day.",
    "course": "—",
    "dosage": "1.5-3 g",
@@ -4312,7 +4312,7 @@
   "Марганец": {
    "about": "Manganese is an essential trace element, but the SR on minerals for sports explicitly states: no relevant work on manganese was found.",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "ESPEN notes the potential toxicity of micronutrients in excess; There is no data on safe doses of manganese in the pool.",
    "course": "not specified",
    "dosage": "No data",
@@ -4351,7 +4351,7 @@
   "Медь": {
    "about": "Copper is an essential mineral, but there is no data on the benefits of supplementation at normal levels: ESPEN explicitly notes the lack of intervention studies.",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "ESPEN specifically addresses the potential toxicity of micronutrients in excess; There is no data on the upper limit specifically for copper in the pool.",
    "course": "not specified; ESPEN describes monitoring micronutrient status during nutritional support",
    "dosage": "No data",
@@ -4509,7 +4509,7 @@
   "Метионин": {
    "about": "All three meta-analyses on methionine are about dairy cows, not people; for a person as a supplement there is no data in the pool.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "Doses and effects cannot be transferred from dairy cows to humans: these animals use methionine to synthesize milk protein.",
    "course": "not specified in abstracts for humans; in cows the optimal duration is 68-72 days",
    "dosage": "No data",
@@ -4548,7 +4548,7 @@
   "Молибден": {
    "about": "Molybdenum is an essential trace element; There are no MAs prescribed for people in the selection: the reviews concern the status of microelements and toxic metals; dietary supplements have not been studied.",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "Excess micronutrients are potentially harmful; reviews note harm from excess metals - supplementation without indications is not justified.",
    "course": "Not installed.",
    "dosage": "No data: the purpose of molybdenum in the abstracts has not been studied.",
@@ -4636,7 +4636,7 @@
     "FFF"
    ],
    "guidelines": "EFSA: DHA for brain and vision. AHA: fish 2 times a week. Cochrane: at CVD events - “little or no effect” (not “modest”).",
-   "how_to_choose": "On the can there are mg of EPA+DHA, not “fish oil 1000 mg”; TG/rTG forms; oxidation (TOTOX) if indicated.",
+   "how_to_choose": "Look for mg of EPA+DHA on the label, not “fish oil 1000 mg”; TG/rTG forms; oxidation (TOTOX) if indicated.",
    "interactions": [
     {
      "note": "enhances the effect, control of clotting",
@@ -4677,7 +4677,7 @@
   "Орнитин": {
    "about": "Ornithine was studied only for safety: SR 22 studies on healthy people found a maximum of 14,025 mg/day, but did not evaluate the effectiveness.",
    "category": "Sports & Performance",
-   "category_group": "sport",
+   "category_group": "metab",
    "caution": "The main adverse events in SR are gastrointestinal disorders; risk analysis showed a difference of 0.00 (95% CI ±0.02, p = 1.00).",
    "course": "the maximum duration studied in SR is 156 days; Dosage regimens for sports have not been studied",
    "dosage": "No data",
@@ -4721,7 +4721,7 @@
   "Пажитник": {
    "about": "Trigonella spice: in diabetics reduces fasting, after meals and HbA1c sugar; healthy people do not.",
    "category": "Women's Health",
-   "category_group": "metab",
+   "category_group": "women",
    "caution": "Fenugreek (Trigonella foenum-graecum). For glycemic control: meta-analysis (24438170) shows reduction in fasting sugar. For lactation: Individual RCTs show an increase in milk volume. For testosterone/libido: data are limited and conflicting. There is little data (1 abstract in the database). Safe in standard doses (5-15 g seeds or 500-1000 mg extract).",
    "course": "—",
    "dosage": "500 mg-6 g/day",
@@ -4826,7 +4826,7 @@
   "Пикногенол": {
    "about": "Pine bark extract: moderately reduces blood pressure, lipids and glucose; “panacea” has not been proven.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "Pycnogenol is an extract of the bark of the French maritime pine (Pinus pinaster). There is 1 Cochrane review (22513958) on chronic diseases. For blood pressure: moderate decrease. For lipids: data are mixed. Safe in standard doses (50-200 mg/day). Antioxidant properties have been well studied, but clinical outcomes are often limited.",
    "course": "—",
    "dosage": "50-100 mg",
@@ -5088,7 +5088,7 @@
   "Расторопша": {
    "about": "Silymarin stabilizes hepatocyte membranes; improves markers, clinical significance is controversial.",
    "category": "Other",
-   "category_group": "liver",
+   "category_group": "neutral",
    "caution": "Milk thistle (Silybum marianum, silymarin). For metabolic liver dysfunction (MLD): there is a Cochrane review. For alcoholic/viral hepatitis: Cochrane shows limited effectiveness. For insulin resistance: there is data. Clinical significance is controversial—biochemical markers improve, but clinical outcomes are often insignificant. Safe.",
    "course": "—",
    "dosage": "420 mg silymarin/day",
@@ -5184,7 +5184,7 @@
   "Ресвератрол": {
    "about": "Grape polyphenol: improves biomarkers (lipids, glucose), clinical value not proven.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "Resveratrol is a polyphenol from grapes. There is a lot of data on biomarkers (lipids, inflammation, oxidative stress, insulin resistance), but clinical outcomes are often insignificant. Bioavailability is low (rapidly metabolized). Doses in RCT are often very high (500-1500 mg/day), in dietary supplements - 50-100 mg. For obesity/type 2 diabetes: data available. For cardiovascular outcomes: effect not proven. 'French paradox' - marketing.",
    "course": "—",
    "dosage": "100-500 mg",
@@ -5332,7 +5332,7 @@
   "Селен": {
    "about": "Selenium is a trace element for the thyroid gland; the effect of dietary supplements was confirmed in patients with Hashimoto's thyroiditis; in healthy people with normal status, no benefit was shown.",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "Toxic in excess (selenosis); if the status is normal, supplements are not recommended; discuss the dose with your doctor.",
    "course": "Course according to RCT schemes from MA 2024 (weeks-months), duration - on the dynamics of antibodies and TSH under the supervision of a physician.",
    "dosage": "The exact dose of selenium in dietary supplements is not given in the abstracts.",
@@ -5426,7 +5426,7 @@
   "Сульфорафан": {
    "about": "Active substance from broccoli and other cruciferous vegetables. Potent antioxidant in vitro, but RCTs in humans are few and small. The actual effect of food may be greater than that of capsules.",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "For hypothyroidism - be careful (in high doses it affects the thyroid gland). Rarely - GI discomfort. Human studies are limited, with most of the data being in vitro.",
    "course": "8-12 weeks; the effect accumulates",
    "dosage": "10-40 mg",
@@ -5476,7 +5476,7 @@
   "Сывороточный протеин": {
    "about": "Gold Standard Protein: Leucine + Full Amino Profile; works with strength loads and sarcopenia.",
    "category": "Sports & Performance",
-   "category_group": "sport",
+   "category_group": "metab",
    "caution": "Whey protein is the gold standard of protein for athletes and seniors. For muscle mass: Multiple meta-analyses support effectiveness when combined with strength training. For sarcopenia in the elderly: works. For glycemic control: improvement of postprandial glucose. For weight loss: there is evidence when combined with diet. Isolate vs. concentrate: isolate contains more protein. Dose: 20-40 g/day.",
    "course": "—",
    "dosage": "20-40 g",
@@ -5531,7 +5531,7 @@
   "Таурин": {
    "about": "Sulfoamino acid-osmolyte: improves cardiometabolic markers - glucose, lipids, blood pressure, liver.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "Taurine is a sulfonic acid with many functions. For cardiometabolism: Meta-analyses show modest improvements in blood pressure/lipids in people with metabolic problems. For cognitive function: limited data (40320621). For height in low birth weight infants: data available (29368111). Safe in doses of 1-6 g/day.",
    "course": "—",
    "dosage": "500-2000 mg",
@@ -5639,7 +5639,7 @@
   "Трибулус": {
    "about": "The myth of the “testosterone booster”: it does not affect T in most people; for erectile dysfunction, IIEF is higher.",
    "category": "Women's Health",
-   "category_group": "metab",
+   "category_group": "women",
    "caution": "Tribulus (Tribulus terrestris). There are NO meta-analyses or systematic reviews in PubMed. Individual RCTs show no significant effect on testosterone in healthy men. Popularity as a 'testosterone booster' in sports nutrition has NOT been proven. For libido in women: limited data. Safe in standard doses, but effectiveness is questionable.",
    "course": "—",
    "dosage": "750-1500 mg",
@@ -5779,7 +5779,7 @@
   "Хлорофилл": {
    "about": "Chlorophyllin reduces the bioavailability of aflatoxins; “detox” and “for acne” are not confirmed.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "Chlorophyll/chlorophyllin. There are NO meta-analyses or systematic reviews on clinical effects in PubMed. Popular claims: 'detox', 'antioxidant', 'wound healing', 'anti-carcinogenic' - are not supported by systematic evidence. Chlorophyllin (semi-synthetic water-soluble form) has been studied in the context of reducing aflatoxin absorption, but no systematic reviews are available. Popularity on TikTok/Instagram ≠ evidence.",
    "course": "—",
    "dosage": "100 mg/day (TikTok trend)",
@@ -5872,7 +5872,7 @@
   "Хром": {
    "about": "Strengthens insulin receptor signaling; with T2D - weak shifts in glycemia and lipids, weight - no.",
    "category": "Other",
-   "category_group": "metab",
+   "category_group": "neutral",
    "caution": "Chromium (usually picolinate). For type 2 diabetes: meta-analyses show small reductions in fasting glucose and HbA1c. For obesity: Cochrane (24293292) shows an INsignificant effect on weight. For PCOS: data available. For pressure: the effect is small. The data are mixed, the clinical significance is controversial. Safe at standard doses (200-1000 mcg/day).",
    "course": "—",
    "dosage": "200-400 mcg",
@@ -5983,7 +5983,7 @@
   "Цистеин": {
    "about": "Cysteine is a precursor to glutathione; MA for free cysteine ​​is small, the data relate to the NAC derivative (mucolytics for COPD, paracetamol poisoning).",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "Do not mix cysteine and NAC as equivalents; high-dose amino acids were not assessed in abstracts; for medical conditions - consult a doctor.",
    "course": "Not installed.",
    "dosage": "No data",
@@ -6133,7 +6133,7 @@
   "Чёрный тмин": {
    "about": "Thymoquinone: Moderately improves glycemia, blood pressure, weight, and inflammation in metabolic diseases.",
    "category": "Other",
-   "category_group": "immune",
+   "category_group": "neutral",
    "caution": "Black cumin (Nigella sativa, thymoquinone). For inflammation and oxidative stress: data available. For cardiometabolic factors in metabolic syndrome/diabetes: mixed evidence. For asthma: data available. Data are sparse and RCT quality is often poor. Safe in standard doses.",
    "course": "—",
    "dosage": "1-2 g",
@@ -6186,7 +6186,7 @@
   "Шатавари": {
    "about": "Classic Ayurveda for women's health. The main use is to stimulate lactation in nursing mothers.",
    "category": "Other",
-   "category_group": "general",
+   "category_group": "neutral",
    "caution": "Not recommended during pregnancy without consulting a doctor. During lactation, an effect on hormones is possible. Check for human studies - there are few.",
    "course": "4-8 weeks; for lactation - as prescribed",
    "dosage": "250-500 mg",

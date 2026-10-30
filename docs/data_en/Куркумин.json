@@ -8,7 +8,7 @@
   "Куркумин": {
    "about": "Turmeric polyphenol: inflammation (NF-κB); bioavailability itself is poor.",
    "category": "Other",
-   "category_group": "immune",
+   "category_group": "neutral",
    "caution": "The bioavailability of curcumin is VERY low without enhancers (piperine, liposomes, nanoparticles). Cochrane: Works to maintain remission in ulcerative colitis. For OA: moderate effect. For weight loss/cancer: data are weak. Caution: cholelithiasis, anticoagulants.",
    "course": "courses",
    "dosage": "500 mg with piperine",
@@ -21,7 +21,7 @@
     "with piperine"
    ],
    "guidelines": "EFSA: claims not approved; a number of MAs have a modest effect in osteoarthritis (small trials, heterogeneity).",
-   "how_to_choose": "Standardization of 95% curcuminoids + piperine or phosphosome/liquid forms; “turmeric powder in capsule” is weak.",
+   "how_to_choose": "Standardization of 95% curcuminoids + piperine or phytosome/liquid forms; “turmeric powder in capsule” is weak.",
    "interactions": [
     {
      "note": "enhances the effect, risk of bleeding",
